@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:35:31.477Z",
+  "updatedAt": "2026-11-29T07:09:42.321Z",
   "count": 10,
   "sources": [
     {
@@ -98,65 +98,49 @@
     {
       "source": "Dwarkesh Podcast",
       "message": "https://api.substack.com/feed/podcast/69345.rss returned HTTP 403"
-    },
-    {
-      "source": "OpenAI YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A returned HTTP 503"
-    },
-    {
-      "source": "Google DeepMind YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A returned HTTP 503"
-    },
-    {
-      "source": "Anthropic YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA returned HTTP 503"
-    },
-    {
-      "source": "NVIDIA Developer YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw returned HTTP 503"
     }
   ],
   "items": [
     {
-      "title": "OpenAI 就商业秘密盗窃和涉嫌胁迫共同供应商对苹果公司提起反诉",
-      "link": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+      "title": "一项新研究对人工智能公司如何测试旨在对其代理进行监管的安全系统提出了质疑",
+      "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
-      "summary": "OpenAI正在加州法院起诉苹果，指控其窃取商业秘密并胁迫共同供应商。此项反诉是在苹果公司今年夏天提起诉讼之后提出的。就在两年前，两家公司还联手将ChatGPT带入",
-      "publishedAt": "2026-11-27T19:38:37.000Z",
-      "titleOriginal": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-      "summaryOriginal": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT t",
-      "titleZh": "OpenAI 就商业秘密盗窃和涉嫌胁迫共同供应商对苹果公司提起反诉",
-      "summaryZh": "OpenAI正在加州法院起诉苹果，指控其窃取商业秘密并胁迫共同供应商。此项反诉是在苹果公司今年夏天提起诉讼之后提出的。就在两年前，两家公司还联手将ChatGPT带入",
+      "summary": "英国人工智能安全研究所正在质疑，针对人工智能监控器的模拟破坏测试是否真的能证明什么。在一项新研究中，基于GPT-5.4构建的前OpenAI监视器在标准条件下仅漏掉了0.2%至0.5%的有害行为。",
+      "publishedAt": "2026-11-28T18:46:09.000Z",
+      "titleOriginal": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "summaryOriginal": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard ",
+      "titleZh": "一项新研究对人工智能公司如何测试旨在对其代理进行监管的安全系统提出了质疑",
+      "summaryZh": "英国人工智能安全研究所正在质疑，针对人工智能监控器的模拟破坏测试是否真的能证明什么。在一项新研究中，基于GPT-5.4构建的前OpenAI监视器在标准条件下仅漏掉了0.2%至0.5%的有害行为。",
       "language": "zh-CN"
     },
     {
-      "title": "彭博社报道称，被禁的Nvidia Blackwell芯片出现在与Alice Huang有关的上海数据中心",
-      "link": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+      "title": "陶哲轩认为人工智能将迎来“大数学”时代，但称大型科技公司的证明是“有毒废物”",
+      "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
-      "summary": "据彭博社调查，两家中国公司在与黄钰清有关联的上海数据中心安装了英伟达的强大Blackwell芯片。一个序列号将彭博社的调查引向了台湾制造商技嘉。出口这些芯片",
-      "publishedAt": "2026-11-27T18:27:02.000Z",
-      "titleOriginal": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-      "summaryOriginal": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chi",
-      "titleZh": "彭博社报道称，被禁的Nvidia Blackwell芯片出现在与Alice Huang有关的上海数据中心",
-      "summaryZh": "据彭博社调查，两家中国公司在与黄钰清有关联的上海数据中心安装了英伟达的强大Blackwell芯片。一个序列号将彭博社的调查引向了台湾制造商技嘉。出口这些芯片",
+      "summary": "陶哲轩在Hard Fork播客中阐述了他对“大数学”的愿景。人机团队将不再是单打独斗，而是系统性地梳理数以千计的问题。他还将大型科技公司的人工智能证明称为“有毒废物”，并表示这些模型",
+      "publishedAt": "2026-11-28T14:45:01.000Z",
+      "titleOriginal": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms&#039; proofs \"toxic waste\"",
+      "summaryOriginal": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models ",
+      "titleZh": "陶哲轩认为人工智能将迎来“大数学”时代，但称大型科技公司的证明是“有毒废物”",
+      "summaryZh": "陶哲轩在Hard Fork播客中阐述了他对“大数学”的愿景。人机团队将不再是单打独斗，而是系统性地梳理数以千计的问题。他还将大型科技公司的人工智能证明称为“有毒废物”，并表示这些模型",
       "language": "zh-CN"
     },
     {
-      "title": "来自Meta和AMI Labs的三项研究支持了Yann LeCun对JEPA世界模型而非大型语言模型的押注",
-      "link": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+      "title": "在Anthropic对大部分证据进行编辑后，英国议会要求提供未经编辑的METR安全报告",
+      "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
-      "summary": "Yann LeCun 正通过他的初创公司 AMI Labs 推进他的语言模型替代方案。JEPA 架构旨在为机器提供一个能够捕捉因果关系的内部世界模型。三项新研究显示机器人取得了进展",
-      "publishedAt": "2026-11-27T16:58:56.000Z",
-      "titleOriginal": "Three studies from Meta and AMI Labs back Yann LeCun&#039;s bet on JEPA world models over large language models",
-      "summaryOriginal": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot",
-      "titleZh": "来自Meta和AMI Labs的三项研究支持了Yann LeCun对JEPA世界模型而非大型语言模型的押注",
-      "summaryZh": "Yann LeCun 正通过他的初创公司 AMI Labs 推进他的语言模型替代方案。JEPA 架构旨在为机器提供一个能够捕捉因果关系的内部世界模型。三项新研究显示机器人取得了进展",
+      "summary": "英国议会正在加大对Anthropic的施压。委员会主席利亚姆·伯恩要求在12月4日之前提交未予删减的METR人工智能加速安全报告。METR此前曾批评Anthropic删减了“最具信息量”的证据。",
+      "publishedAt": "2026-11-28T13:42:00.000Z",
+      "titleOriginal": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "summaryOriginal": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before ",
+      "titleZh": "在Anthropic对大部分证据进行编辑后，英国议会要求提供未经编辑的METR安全报告",
+      "summaryZh": "英国议会正在加大对Anthropic的施压。委员会主席利亚姆·伯恩要求在12月4日之前提交未予删减的METR人工智能加速安全报告。METR此前曾批评Anthropic删减了“最具信息量”的证据。",
       "language": "zh-CN"
     },
     {
@@ -165,12 +149,12 @@
       "source": "arXiv cs.AI",
       "sourceHome": "https://arxiv.org/list/cs.AI/recent",
       "category": "研究论文",
-      "summary": "arXiv:2611.33160v1 公告类型：新摘要：已部署的AI的许多故障并非源于推理能力薄弱，而是源于任务所依赖的状态与系统采取行动时所具备的上下文之间存在不匹配。相关用户状态、存储库",
+      "summary": "arXiv:2611.33160v1 公告类型：新摘要：已部署的AI出现许多故障，原因并非在于推理能力薄弱，而是任务所依赖的状态与系统采取行动时所具备的上下文之间存在不匹配。相关用户状态、存储库",
       "publishedAt": "2026-11-27T05:00:00.000Z",
       "titleOriginal": "Context Scaling: A New Frontier of AI Scaling",
       "summaryOriginal": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the system acts. Relevant user state, reposito",
       "titleZh": "上下文扩展：人工智能扩展的新前沿",
-      "summaryZh": "arXiv:2611.33160v1 公告类型：新摘要：已部署的AI的许多故障并非源于推理能力薄弱，而是源于任务所依赖的状态与系统采取行动时所具备的上下文之间存在不匹配。相关用户状态、存储库",
+      "summaryZh": "arXiv:2611.33160v1 公告类型：新摘要：已部署的AI出现许多故障，原因并非在于推理能力薄弱，而是任务所依赖的状态与系统采取行动时所具备的上下文之间存在不匹配。相关用户状态、存储库",
       "language": "zh-CN"
     },
     {
@@ -179,12 +163,12 @@
       "source": "arXiv cs.AI",
       "sourceHome": "https://arxiv.org/list/cs.AI/recent",
       "category": "研究论文",
-      "summary": "arXiv:2611.33161v1 公告类型：新摘要：当LLM或VLM生成多个候选答案时，选择最佳答案通常依赖于模型自身的置信度、经过训练的评判模型或领域检查。每种方法都有一个已知的弱点：",
+      "summary": "arXiv:2611.33161v1 公告类型：新文章摘要：当LLM或VLM生成多个候选答案时，选择最佳答案通常依赖于模型自身的置信度、经过训练的评判模型或领域检查。每种方法都有一个已知的弱点：",
       "publishedAt": "2026-11-27T05:00:00.000Z",
       "titleOriginal": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
       "summaryOriginal": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: a",
       "titleZh": "针对 LLM 和 VLM 候选模型选择的约束感知测试时评分",
-      "summaryZh": "arXiv:2611.33161v1 公告类型：新摘要：当LLM或VLM生成多个候选答案时，选择最佳答案通常依赖于模型自身的置信度、经过训练的评判模型或领域检查。每种方法都有一个已知的弱点：",
+      "summaryZh": "arXiv:2611.33161v1 公告类型：新文章摘要：当LLM或VLM生成多个候选答案时，选择最佳答案通常依赖于模型自身的置信度、经过训练的评判模型或领域检查。每种方法都有一个已知的弱点：",
       "language": "zh-CN"
     },
     {
