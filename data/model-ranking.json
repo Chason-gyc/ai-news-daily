@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "itemsCount": 27,
   "sourceLabel": "任务分榜：LMArena / Hugging Face Open LLM Leaderboard",
   "sourceText": "综合榜使用 LMArena Text Style Control 的 overall 分类；代码榜使用 LMArena WebDev Arena；开源榜使用 Hugging Face Open LLM Leaderboard，且不会以闭源模型替补。源不可用时仅保留该分类的上次结果。",
@@ -358,34 +358,6 @@
       "items": [
         {
           "rank": 1,
-          "name": "Claude Fable 5.2 (xHigh)",
-          "bestFor": "网页开发、代码生成与工具调用",
-          "specs": [
-            {
-              "label": "来源",
-              "value": "anthropic"
-            },
-            {
-              "label": "WebDev 评分",
-              "value": "1817"
-            },
-            {
-              "label": "类型",
-              "value": "文本/推理"
-            },
-            {
-              "label": "用途",
-              "value": "通用"
-            },
-            {
-              "label": "许可证",
-              "value": "Proprietary"
-            }
-          ],
-          "reason": "Claude Fable 5.2 (xHigh) 来自 LMArena WebDev Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
-        },
-        {
-          "rank": 2,
           "name": "Claude Opus 5.5 (Max)",
           "bestFor": "网页开发、代码生成与工具调用",
           "specs": [
@@ -413,7 +385,63 @@
           "reason": "Claude Opus 5.5 (Max) 来自 LMArena WebDev Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
         },
         {
+          "rank": 2,
+          "name": "Claude Fable 5.2 (xHigh)",
+          "bestFor": "网页开发、代码生成与工具调用",
+          "specs": [
+            {
+              "label": "来源",
+              "value": "anthropic"
+            },
+            {
+              "label": "WebDev 评分",
+              "value": "1815"
+            },
+            {
+              "label": "类型",
+              "value": "文本/推理"
+            },
+            {
+              "label": "用途",
+              "value": "通用"
+            },
+            {
+              "label": "许可证",
+              "value": "Proprietary"
+            }
+          ],
+          "reason": "Claude Fable 5.2 (xHigh) 来自 LMArena WebDev Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
+        },
+        {
           "rank": 3,
+          "name": "GPT-6.2 Astra (Max)",
+          "bestFor": "网页开发、代码生成与工具调用",
+          "specs": [
+            {
+              "label": "来源",
+              "value": "openai"
+            },
+            {
+              "label": "WebDev 评分",
+              "value": "1772"
+            },
+            {
+              "label": "类型",
+              "value": "文本/推理"
+            },
+            {
+              "label": "用途",
+              "value": "通用"
+            },
+            {
+              "label": "许可证",
+              "value": "Proprietary"
+            }
+          ],
+          "reason": "GPT-6.2 Astra (Max) 来自 LMArena WebDev Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
+        },
+        {
+          "rank": 4,
           "name": "Claude Sonnet 5.5 (xHigh)",
           "bestFor": "网页开发、代码生成与工具调用",
           "specs": [
@@ -441,34 +469,6 @@
           "reason": "Claude Sonnet 5.5 (xHigh) 来自 LMArena WebDev Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
         },
         {
-          "rank": 4,
-          "name": "GPT-6.2 Astra (Max)",
-          "bestFor": "网页开发、代码生成与工具调用",
-          "specs": [
-            {
-              "label": "来源",
-              "value": "openai"
-            },
-            {
-              "label": "WebDev 评分",
-              "value": "1769"
-            },
-            {
-              "label": "类型",
-              "value": "文本/推理"
-            },
-            {
-              "label": "用途",
-              "value": "通用"
-            },
-            {
-              "label": "许可证",
-              "value": "Proprietary"
-            }
-          ],
-          "reason": "GPT-6.2 Astra (Max) 来自 LMArena WebDev Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
-        },
-        {
           "rank": 5,
           "name": "GPT-6 Astra (Max)",
           "bestFor": "网页开发、代码生成与工具调用",
@@ -479,7 +479,7 @@
             },
             {
               "label": "WebDev 评分",
-              "value": "1764"
+              "value": "1765"
             },
             {
               "label": "类型",
@@ -507,7 +507,7 @@
             },
             {
               "label": "WebDev 评分",
-              "value": "1759"
+              "value": "1761"
             },
             {
               "label": "类型",
@@ -827,10 +827,10 @@
       "title": "代码与工程",
       "text": "看代码库理解、补丁稳定性和测试修复能力；成本敏感时可用开源模型做批量辅助。",
       "choices": [
-        "Claude Fable 5.2 (xHigh)",
         "Claude Opus 5.5 (Max)",
-        "Claude Sonnet 5.5 (xHigh)",
-        "GPT-6.2 Astra (Max)"
+        "Claude Fable 5.2 (xHigh)",
+        "GPT-6.2 Astra (Max)",
+        "Claude Sonnet 5.5 (xHigh)"
       ]
     },
     {
