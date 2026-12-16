@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15",
-  "itemsCount": 27,
+  "updatedAt": "2026-12-16",
+  "itemsCount": 25,
   "sourceLabel": "任务分榜：LMArena / Hugging Face Open LLM Leaderboard",
   "sourceText": "综合榜使用 LMArena Text Style Control 的 overall 分类；代码榜使用 LMArena WebDev Arena；开源榜使用 Hugging Face Open LLM Leaderboard，且不会以闭源模型替补。源不可用时仅保留该分类的上次结果。",
   "sourceChips": [
@@ -16,6 +16,34 @@
       "items": [
         {
           "rank": 1,
+          "name": "GPT-6.3 Astra (Max)",
+          "bestFor": "通用问答、推理与多轮对话",
+          "specs": [
+            {
+              "label": "来源",
+              "value": "openai"
+            },
+            {
+              "label": "Arena 评分",
+              "value": "1549"
+            },
+            {
+              "label": "类型",
+              "value": "文本/推理"
+            },
+            {
+              "label": "用途",
+              "value": "通用"
+            },
+            {
+              "label": "许可证",
+              "value": "Proprietary"
+            }
+          ],
+          "reason": "GPT-6.3 Astra (Max) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
+        },
+        {
+          "rank": 2,
           "name": "Gemini 4 Carbon (High)",
           "bestFor": "通用问答、推理与多轮对话",
           "specs": [
@@ -25,7 +53,7 @@
             },
             {
               "label": "Arena 评分",
-              "value": "1527"
+              "value": "1528"
             },
             {
               "label": "类型",
@@ -43,7 +71,7 @@
           "reason": "Gemini 4 Carbon (High) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "Gemini 4 Argon (High)",
           "bestFor": "通用问答、推理与多轮对话",
           "specs": [
@@ -53,7 +81,7 @@
             },
             {
               "label": "Arena 评分",
-              "value": "1520"
+              "value": "1523"
             },
             {
               "label": "类型",
@@ -71,34 +99,6 @@
           "reason": "Gemini 4 Argon (High) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
         },
         {
-          "rank": 3,
-          "name": "Gemini 4 Neon (High)",
-          "bestFor": "通用问答、推理与多轮对话",
-          "specs": [
-            {
-              "label": "来源",
-              "value": "google"
-            },
-            {
-              "label": "Arena 评分",
-              "value": "1512"
-            },
-            {
-              "label": "类型",
-              "value": "多模态/文本"
-            },
-            {
-              "label": "用途",
-              "value": "通用"
-            },
-            {
-              "label": "许可证",
-              "value": "Proprietary"
-            }
-          ],
-          "reason": "Gemini 4 Neon (High) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
-        },
-        {
           "rank": 4,
           "name": "Muse Wonder (Max)",
           "bestFor": "通用问答、推理与多轮对话",
@@ -109,7 +109,7 @@
             },
             {
               "label": "Arena 评分",
-              "value": "1512"
+              "value": "1513"
             },
             {
               "label": "类型",
@@ -128,7 +128,35 @@
         },
         {
           "rank": 5,
-          "name": "Claude Opus 5.5 (High)",
+          "name": "Gemini 4 Neon (xHigh)",
+          "bestFor": "通用问答、推理与多轮对话",
+          "specs": [
+            {
+              "label": "来源",
+              "value": "google"
+            },
+            {
+              "label": "Arena 评分",
+              "value": "1511"
+            },
+            {
+              "label": "类型",
+              "value": "多模态/文本"
+            },
+            {
+              "label": "用途",
+              "value": "通用"
+            },
+            {
+              "label": "许可证",
+              "value": "Proprietary"
+            }
+          ],
+          "reason": "Gemini 4 Neon (xHigh) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
+        },
+        {
+          "rank": 6,
+          "name": "Claude Fable 5.2 (Max)",
           "bestFor": "通用问答、推理与多轮对话",
           "specs": [
             {
@@ -152,10 +180,38 @@
               "value": "Proprietary"
             }
           ],
+          "reason": "Claude Fable 5.2 (Max) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
+        },
+        {
+          "rank": 7,
+          "name": "Claude Opus 5.5 (High)",
+          "bestFor": "通用问答、推理与多轮对话",
+          "specs": [
+            {
+              "label": "来源",
+              "value": "anthropic"
+            },
+            {
+              "label": "Arena 评分",
+              "value": "1504"
+            },
+            {
+              "label": "类型",
+              "value": "文本/推理"
+            },
+            {
+              "label": "用途",
+              "value": "通用"
+            },
+            {
+              "label": "许可证",
+              "value": "Proprietary"
+            }
+          ],
           "reason": "Claude Opus 5.5 (High) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
         },
         {
-          "rank": 6,
+          "rank": 8,
           "name": "Claude Fable 5 (High)",
           "bestFor": "通用问答、推理与多轮对话",
           "specs": [
@@ -183,7 +239,7 @@
           "reason": "Claude Fable 5 (High) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "name": "Claude Opus 4.6 (High)",
           "bestFor": "通用问答、推理与多轮对话",
           "specs": [
@@ -209,62 +265,6 @@
             }
           ],
           "reason": "Claude Opus 4.6 (High) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
-        },
-        {
-          "rank": 8,
-          "name": "Claude Fable 5.2 (Max)",
-          "bestFor": "通用问答、推理与多轮对话",
-          "specs": [
-            {
-              "label": "来源",
-              "value": "anthropic"
-            },
-            {
-              "label": "Arena 评分",
-              "value": "1502"
-            },
-            {
-              "label": "类型",
-              "value": "文本/推理"
-            },
-            {
-              "label": "用途",
-              "value": "通用"
-            },
-            {
-              "label": "许可证",
-              "value": "Proprietary"
-            }
-          ],
-          "reason": "Claude Fable 5.2 (Max) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
-        },
-        {
-          "rank": 9,
-          "name": "Claude Fable 5.1 (Max)",
-          "bestFor": "通用问答、推理与多轮对话",
-          "specs": [
-            {
-              "label": "来源",
-              "value": "anthropic"
-            },
-            {
-              "label": "Arena 评分",
-              "value": "1502"
-            },
-            {
-              "label": "类型",
-              "value": "文本/推理"
-            },
-            {
-              "label": "用途",
-              "value": "通用"
-            },
-            {
-              "label": "许可证",
-              "value": "Proprietary"
-            }
-          ],
-          "reason": "Claude Fable 5.1 (Max) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
         },
         {
           "rank": 10,
@@ -296,20 +296,20 @@
         },
         {
           "rank": 11,
-          "name": "Gemini 3.8 Flash (High)",
+          "name": "Claude Fable 5.1 (Max)",
           "bestFor": "通用问答、推理与多轮对话",
           "specs": [
             {
               "label": "来源",
-              "value": "google"
+              "value": "anthropic"
             },
             {
               "label": "Arena 评分",
-              "value": "1498"
+              "value": "1500"
             },
             {
               "label": "类型",
-              "value": "多模态/文本"
+              "value": "文本/推理"
             },
             {
               "label": "用途",
@@ -320,7 +320,7 @@
               "value": "Proprietary"
             }
           ],
-          "reason": "Gemini 3.8 Flash (High) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
+          "reason": "Claude Fable 5.1 (Max) 来自 LMArena Text Arena 最新公开榜单；不同榜单衡量的任务不同，不应与其他榜单分数直接比较。"
         },
         {
           "rank": 12,
@@ -333,7 +333,7 @@
             },
             {
               "label": "Arena 评分",
-              "value": "1498"
+              "value": "1497"
             },
             {
               "label": "类型",
@@ -367,7 +367,7 @@
             },
             {
               "label": "WebDev 评分",
-              "value": "1951"
+              "value": "1949"
             },
             {
               "label": "类型",
@@ -451,7 +451,7 @@
             },
             {
               "label": "WebDev 评分",
-              "value": "1774"
+              "value": "1776"
             },
             {
               "label": "类型",
@@ -507,7 +507,7 @@
             },
             {
               "label": "WebDev 评分",
-              "value": "1765"
+              "value": "1766"
             },
             {
               "label": "类型",
@@ -535,7 +535,7 @@
             },
             {
               "label": "WebDev 评分",
-              "value": "1759"
+              "value": "1758"
             },
             {
               "label": "类型",
@@ -563,7 +563,7 @@
             },
             {
               "label": "WebDev 评分",
-              "value": "1757"
+              "value": "1758"
             },
             {
               "label": "类型",
@@ -818,9 +818,9 @@
       "title": "默认高难任务",
       "text": "优先选择综合榜靠前且稳定可用的模型，适合复杂分析、长链路代码和 Agent 自动化。",
       "choices": [
+        "GPT-6.3 Astra (Max)",
         "Gemini 4 Carbon (High)",
-        "Gemini 4 Argon (High)",
-        "Gemini 4 Neon (High)"
+        "Gemini 4 Argon (High)"
       ]
     },
     {
