@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T02:02:07.358Z",
+  "updatedAt": "2026-12-22T06:33:52.456Z",
   "count": 10,
   "frontierReleases": {
-    "updatedAt": "2026-12-22T02:02:07.341Z",
+    "updatedAt": "2026-12-22T06:33:52.443Z",
     "perOrgLimit": 3,
     "groups": [
       {
@@ -291,6 +291,14 @@
     {
       "source": "Dwarkesh Podcast",
       "message": "https://api.substack.com/feed/podcast/69345.rss returned HTTP 403"
+    },
+    {
+      "source": "OpenAI YouTube",
+      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A returned HTTP 503"
+    },
+    {
+      "source": "Anthropic YouTube",
+      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA returned HTTP 503"
     }
   ],
   "items": [
@@ -423,22 +431,6 @@
       "language": "zh-CN"
     },
     {
-      "title": "推出 GPT-6.2 Cyber",
-      "link": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-2-cyber/",
-      "source": "OpenAI 官方新闻",
-      "sourceHome": "https://openai.com/zh-Hans-CN/news/",
-      "category": "公司/实验室",
-      "frontierOrgId": "openai",
-      "tag": "产品",
-      "summary": "认识一下GPT-6.2 Cyber，这是OpenAI最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过Daybreak Red获得抢先体验。",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "titleOriginal": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "titleZh": "推出 GPT-6.2 Cyber",
-      "summaryOriginal": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "summaryZh": "认识一下GPT-6.2 Cyber，这是OpenAI最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过Daybreak Red获得抢先体验。",
-      "language": "zh-CN"
-    },
-    {
       "title": "Hebbia 使用 GPT-6.3，以减少 40% 的步骤获得正确答案",
       "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI 官方新闻",
@@ -452,6 +444,22 @@
       "summaryOriginal": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "titleZh": "Hebbia 使用 GPT-6.3，以减少 40% 的步骤获得正确答案",
       "summaryZh": "借助GPT-6.3 Astra，Hebbia帮助交易团队减少在整理数字上花费的时间，将更多时间用于权衡数字的含义。",
+      "language": "zh-CN"
+    },
+    {
+      "title": "推出 GPT-6.2 Cyber",
+      "link": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-2-cyber/",
+      "source": "OpenAI 官方新闻",
+      "sourceHome": "https://openai.com/zh-Hans-CN/news/",
+      "category": "公司/实验室",
+      "frontierOrgId": "openai",
+      "tag": "产品",
+      "summary": "认识一下GPT-6.2 Cyber，这是OpenAI最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过Daybreak Red获得抢先体验。",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "titleOriginal": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "titleZh": "推出 GPT-6.2 Cyber",
+      "summaryOriginal": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summaryZh": "认识一下GPT-6.2 Cyber，这是OpenAI最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过Daybreak Red获得抢先体验。",
       "language": "zh-CN"
     }
   ]
