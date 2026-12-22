@@ -26,9 +26,24 @@
       </nav>
 
       <section id="newsTab" class="tab-panel active">
+        <section class="panel frontier-panel">
+          <div class="panel-title">
+            <div>
+              <h2>第一阵营官方发布</h2>
+              <p class="panel-subtitle">直连 OpenAI、Google DeepMind 与 Anthropic 官方页面，独立保留最新动态，不被媒体和论文刷走。</p>
+            </div>
+            <span id="frontierMeta" class="panel-badge">每家最新 3 条</span>
+          </div>
+          <div id="frontierGrid" class="frontier-grid"></div>
+          <p id="frontierEmptyState" class="empty" hidden>暂未获取到第一阵营官方发布，请运行 npm run fetch。</p>
+        </section>
+
         <div class="panel">
           <div class="panel-title">
-            <h2>最新消息</h2>
+            <div>
+              <h2>全网 AI 综合动态</h2>
+              <p class="panel-subtitle">已自动排除上方置顶内容，汇总产业媒体、算力生态、访谈视频与研究论文。</p>
+            </div>
             <span id="count">0 / 10</span>
           </div>
           <ol id="newsList" class="news-list"></ol>

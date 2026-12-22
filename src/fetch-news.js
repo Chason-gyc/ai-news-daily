@@ -13,6 +13,7 @@ const modelRankingPath = path.join(dataDir, 'model-ranking.json');
 const execFileAsync = promisify(execFile);
 
 const MAX_ITEMS = 10;
+const FRONTIER_ITEMS_PER_ORG = 3;
 const TRANSLATE_TARGET = 'zh-CN';
 const TRANSLATE_DELAY_MS = Number(process.env.AI_NEWS_TRANSLATE_DELAY_MS || 350);
 const ENABLE_TRANSLATION = process.env.AI_NEWS_TRANSLATE !== '0';
@@ -24,6 +25,8 @@ const CATEGORY_LIMITS = {
   '算力生态': 2,
   '视频/访谈': 2
 };
+const BROWSER_USER_AGENT =
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const allowInsecureTls =
   process.argv.includes('--insecure-tls') || process.env.AI_NEWS_INSECURE_TLS === '1';
 
@@ -31,24 +34,68 @@ if (allowInsecureTls) {
   process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 }
 
+const FRONTIER_ORGS = [
+  {
+    id: 'openai',
+    name: 'OpenAI',
+    description: 'GPT 系列、ChatGPT 与官方产品发布',
+    homepage: 'https://openai.com/zh-Hans-CN/news/',
+    links: [
+      { label: '中文新闻', url: 'https://openai.com/zh-Hans-CN/news/' }
+    ]
+  },
+  {
+    id: 'google-deepmind',
+    name: 'Google DeepMind',
+    description: 'Gemini 模型家族与 DeepMind 官方发布',
+    homepage: 'https://deepmind.google/models/gemini/',
+    links: [
+      { label: 'Gemini 模型页', url: 'https://deepmind.google/models/gemini/' },
+      { label: 'DeepMind 博客', url: 'https://deepmind.google/blog/' }
+    ]
+  },
+  {
+    id: 'anthropic',
+    name: 'Anthropic',
+    description: 'Claude 模型与 Anthropic 官方公告',
+    homepage: 'https://www.anthropic.com/news',
+    links: [
+      { label: '官方新闻', url: 'https://www.anthropic.com/news' }
+    ]
+  }
+];
+
 const SOURCES = [
   {
-    name: 'OpenAI Blog',
+    name: 'OpenAI 官方新闻',
+    type: 'openai-news',
     url: 'https://openai.com/news/rss.xml',
-    homepage: 'https://openai.com/news/',
-    category: '公司/实验室'
+    zhPageUrl: 'https://openai.com/zh-Hans-CN/news/',
+    homepage: 'https://openai.com/zh-Hans-CN/news/',
+    category: '公司/实验室',
+    frontierOrgId: 'openai'
   },
   {
     name: 'Google DeepMind',
-    url: 'https://deepmind.google/discover/blog/rss.xml',
-    homepage: 'https://deepmind.google/discover/blog/',
-    category: '公司/实验室'
+    url: 'https://deepmind.google/blog/rss.xml',
+    homepage: 'https://deepmind.google/models/gemini/',
+    category: '公司/实验室',
+    frontierOrgId: 'google-deepmind'
+  },
+  {
+    name: 'Google Gemini 官方博客',
+    url: 'https://blog.google/products-and-platforms/products/gemini/rss/',
+    homepage: 'https://deepmind.google/models/gemini/',
+    category: '公司/实验室',
+    frontierOrgId: 'google-deepmind'
   },
   {
     name: 'Anthropic News',
-    url: 'https://www.anthropic.com/news/rss.xml',
+    type: 'anthropic-news',
+    url: 'https://www.anthropic.com/news',
     homepage: 'https://www.anthropic.com/news',
-    category: '公司/实验室'
+    category: '公司/实验室',
+    frontierOrgId: 'anthropic'
   },
   {
     name: 'Microsoft AI Blog',
@@ -372,12 +419,23 @@ function stripCdata(value) {
 function decodeHtml(value = '') {
   return stripCdata(value)
     .replace(/<[^>]*>/g, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/\u00a0/g, ' ')
     .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
-    .replace(/&#x27;/g, "'")
+    .replace(/&#x27;/gi, "'")
+    .replace(/&#(\d+);/g, (_, code) => {
+      const parsed = Number(code);
+      return Number.isFinite(parsed) ? String.fromCodePoint(parsed) : '';
+    })
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => {
+      const parsed = Number.parseInt(hex, 16);
+      return Number.isFinite(parsed) ? String.fromCodePoint(parsed) : '';
+    })
+    .replace(/<[^>]*>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -444,12 +502,22 @@ async function translateText(value) {
   }
 }
 
-async function translateNewsItem(item) {
+async function translateNewsItem(item, translationCache = new Map()) {
   const titleOriginal = item.titleOriginal || item.title;
   const summaryOriginal = item.summaryOriginal || item.summary;
+  const cached = translationCache.get(normalizeUrl(item.link));
 
-  const titleZh = await translateText(titleOriginal);
-  const summaryZh = await translateText(summaryOriginal);
+  const titleZh =
+    (isProbablyChinese(item.titleZh) && item.titleZh) ||
+    (isProbablyChinese(item.title) && item.title) ||
+    (cached?.titleOriginal === titleOriginal && isProbablyChinese(cached.titleZh) ? cached.titleZh : '') ||
+    (await translateText(titleOriginal));
+
+  const summaryZh =
+    (isProbablyChinese(item.summaryZh) && item.summaryZh) ||
+    (isProbablyChinese(item.summary) && item.summary) ||
+    (cached?.summaryOriginal === summaryOriginal && isProbablyChinese(cached.summaryZh) ? cached.summaryZh : '') ||
+    (await translateText(summaryOriginal));
 
   return {
     ...item,
@@ -502,9 +570,218 @@ function normalizeUrl(url) {
   }
 }
 
+function parseChineseDate(value = '') {
+  const match = value.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+  if (!match) return 0;
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  return Date.UTC(year, month - 1, day);
+}
+
 function parseDate(value) {
+  if (!value) return 0;
+  const cnTimestamp = parseChineseDate(String(value));
+  if (cnTimestamp) return cnTimestamp;
   const timestamp = Date.parse(value);
   return Number.isNaN(timestamp) ? 0 : timestamp;
+}
+
+function canonicalArticlePath(url) {
+  try {
+    const parsed = new URL(url);
+    return parsed.pathname.replace(/^\/zh-Hans-CN\//i, '/').replace(/\/+$/, '').toLowerCase();
+  } catch {
+    return String(url || '').replace(/\/+$/, '').toLowerCase();
+  }
+}
+
+function resolveAbsoluteUrl(href, baseUrl) {
+  try {
+    return normalizeUrl(new URL(href, baseUrl).toString());
+  } catch {
+    return '';
+  }
+}
+
+function parseOpenAiZhNews(html, source) {
+  const entries = new Map();
+  const anchorRegex = /<a\b[^>]*>/gi;
+
+  for (const match of html.matchAll(anchorRegex)) {
+    const tag = match[0];
+    const ariaMatch = tag.match(/\baria-label=["']([^"']+)["']/i);
+    const hrefMatch = tag.match(/\bhref=["']([^"']+)["']/i);
+    if (!ariaMatch || !hrefMatch) continue;
+
+    const rawLabel = decodeHtml(ariaMatch[1]).replace(/（在新窗口中打开）|\(opens in a new window\)/gi, '').trim();
+    const parts = rawLabel.split(/\s+-\s+/).map((part) => part.trim()).filter(Boolean);
+    if (parts.length < 2) continue;
+
+    const datePart = parts[parts.length - 1];
+    const publishedAt = parseDate(datePart);
+    if (!publishedAt) continue;
+
+    const tagLabel = parts.length >= 3 ? parts[parts.length - 2] : '';
+    const title = parts.slice(0, parts.length >= 3 ? -2 : -1).join(' - ').trim();
+    const rawHref = decodeHtml(hrefMatch[1]);
+    if (!title || !rawHref || rawHref === '/') continue;
+
+    let link = resolveAbsoluteUrl(rawHref, source.zhPageUrl || source.homepage);
+    if (link.startsWith('https://openai.com/index/')) {
+      link = link.replace('https://openai.com/index/', 'https://openai.com/zh-Hans-CN/index/');
+    }
+
+    const key = canonicalArticlePath(link);
+    if (!entries.has(key)) {
+      entries.set(key, {
+        title,
+        link,
+        tag: tagLabel,
+        publishedAt: new Date(publishedAt).toISOString()
+      });
+    }
+  }
+
+  return entries;
+}
+
+async function fetchOpenAiNews(source) {
+  const [rssResult, zhResult] = await Promise.allSettled([
+    fetchText(source.url, { headers: { 'user-agent': BROWSER_USER_AGENT } }),
+    source.zhPageUrl
+      ? fetchText(source.zhPageUrl, {
+          headers: {
+            'user-agent': BROWSER_USER_AGENT,
+            'accept-language': 'zh-CN,zh;q=0.9,en;q=0.8'
+          }
+        })
+      : Promise.resolve('')
+  ]);
+
+  const rssItems = rssResult.status === 'fulfilled' ? parseFeed(rssResult.value, source) : [];
+  const zhEntries = zhResult.status === 'fulfilled' && zhResult.value ? parseOpenAiZhNews(zhResult.value, source) : new Map();
+
+  if (rssItems.length === 0 && zhEntries.size === 0) {
+    throw rssResult.status === 'rejected'
+      ? rssResult.reason
+      : zhResult.status === 'rejected'
+        ? zhResult.reason
+        : new Error(`No OpenAI news entries parsed from ${source.url}`);
+  }
+
+  const matchedKeys = new Set();
+  const merged = rssItems.map((item) => {
+    const key = canonicalArticlePath(item.link);
+    const zh = zhEntries.get(key);
+    if (!zh) return item;
+
+    matchedKeys.add(key);
+    return {
+      ...item,
+      titleOriginal: item.title,
+      title: zh.title,
+      titleZh: isProbablyChinese(zh.title) ? zh.title : undefined,
+      link: zh.link || item.link,
+      tag: zh.tag || item.tag || ''
+    };
+  });
+
+  for (const [key, zh] of zhEntries.entries()) {
+    if (matchedKeys.has(key)) continue;
+    merged.push({
+      title: zh.title,
+      titleZh: isProbablyChinese(zh.title) ? zh.title : undefined,
+      link: zh.link,
+      source: source.name,
+      sourceHome: source.homepage,
+      category: source.category,
+      frontierOrgId: source.frontierOrgId || null,
+      tag: zh.tag || '',
+      summary: '',
+      publishedAt: zh.publishedAt
+    });
+  }
+
+  return merged;
+}
+
+function parseAnthropicNews(html, source) {
+  const items = [];
+  const seen = new Set();
+  const rowMatches = [...html.matchAll(/<li\b[^>]*data-listing-row=["'][^"']+["'][^>]*>([\s\S]*?)<\/li>/gi)];
+
+  for (const match of rowMatches) {
+    const block = match[1];
+    const titleAnchor = block.match(/<a\b[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?<h3\b[^>]*>([\s\S]*?)<\/h3>[\s\S]*?<\/a>/i);
+    if (!titleAnchor) continue;
+
+    const link = resolveAbsoluteUrl(decodeHtml(titleAnchor[1]), source.url);
+    const title = decodeHtml(titleAnchor[2]);
+    if (!title || !link || seen.has(link)) continue;
+
+    const summaryMatch = block.match(/<p\b[^>]*>([\s\S]*?)<\/p>/i);
+    const timeMatch = block.match(/<time\b[^>]*>([\s\S]*?)<\/time>/i);
+    const labelMatch = block.match(/<a\b[^>]*href=["']\/news\/[^"']+["'][^>]*>([^<]+)<\/a>/i);
+    const publishedAt = parseDate(timeMatch ? decodeHtml(timeMatch[1]) : '');
+
+    seen.add(link);
+    items.push({
+      title,
+      link,
+      source: source.name,
+      sourceHome: source.homepage,
+      category: source.category,
+      frontierOrgId: source.frontierOrgId || null,
+      tag: labelMatch ? decodeHtml(labelMatch[1]) : '',
+      summary: summaryMatch ? decodeHtml(summaryMatch[1]).slice(0, 240) : '',
+      publishedAt: publishedAt ? new Date(publishedAt).toISOString() : null
+    });
+  }
+
+  if (items.length > 0) return items;
+
+  const fallbackMatches = [
+    ...html.matchAll(
+      /<time\b[^>]*>([\s\S]*?)<\/time>[\s\S]{0,600}?<a\b[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?<h3\b[^>]*>([\s\S]*?)<\/h3>(?:[\s\S]*?<p\b[^>]*>([\s\S]*?)<\/p>)?/gi
+    )
+  ];
+
+  for (const match of fallbackMatches) {
+    const publishedAt = parseDate(decodeHtml(match[1]));
+    const link = resolveAbsoluteUrl(decodeHtml(match[2]), source.url);
+    const title = decodeHtml(match[3]);
+    if (!title || !link || seen.has(link)) continue;
+
+    seen.add(link);
+    items.push({
+      title,
+      link,
+      source: source.name,
+      sourceHome: source.homepage,
+      category: source.category,
+      frontierOrgId: source.frontierOrgId || null,
+      tag: '',
+      summary: match[4] ? decodeHtml(match[4]).slice(0, 240) : '',
+      publishedAt: publishedAt ? new Date(publishedAt).toISOString() : null
+    });
+  }
+
+  return items;
+}
+
+async function fetchAnthropicNews(source) {
+  const html = await fetchText(source.url, {
+    headers: {
+      'user-agent': BROWSER_USER_AGENT,
+      accept: 'text/html,application/xhtml+xml'
+    }
+  });
+  const items = parseAnthropicNews(html, source);
+  if (items.length === 0) {
+    throw new Error(`No Anthropic news entries parsed from ${source.url}`);
+  }
+  return items;
 }
 
 function parseFeed(xml, source) {
@@ -524,6 +801,7 @@ function parseFeed(xml, source) {
         getTag(block, 'dc:date');
       const publishedAt = parseDate(publishedText);
       const summary = getTag(block, 'description') || getTag(block, 'summary') || getTag(block, 'content:encoded');
+      const tag = getTag(block, 'category');
 
       return {
         title,
@@ -531,6 +809,8 @@ function parseFeed(xml, source) {
         source: source.name,
         sourceHome: source.homepage,
         category: source.category,
+        frontierOrgId: source.frontierOrgId || null,
+        tag,
         summary: summary.slice(0, 240),
         publishedAt: publishedAt ? new Date(publishedAt).toISOString() : null
       };
@@ -539,19 +819,15 @@ function parseFeed(xml, source) {
 }
 
 async function fetchSource(source) {
-  let xml;
-  const url = source.type === 'youtube' ? await resolveYoutubeFeedUrl(source) : source.url;
-
-  try {
-    xml = await fetchText(url);
-  } catch (error) {
-    if (process.platform !== 'win32') {
-      throw error;
-    }
-
-    xml = await fetchWithPowerShell(url, error);
+  if (source.type === 'openai-news') {
+    return fetchOpenAiNews(source);
+  }
+  if (source.type === 'anthropic-news') {
+    return fetchAnthropicNews(source);
   }
 
+  const url = source.type === 'youtube' ? await resolveYoutubeFeedUrl(source) : source.url;
+  const xml = await fetchText(url);
   return parseFeed(xml, source);
 }
 
@@ -581,26 +857,43 @@ async function fetchWithPowerShell(url, originalError) {
   }
 }
 
-async function readPreviousNews() {
+async function readPreviousNewsPayload() {
   try {
     const content = await readFile(outputPath, 'utf8');
-    const parsed = JSON.parse(content);
-    return Array.isArray(parsed.items) ? parsed.items : [];
+    return JSON.parse(content);
   } catch {
-    return [];
+    return null;
   }
 }
 
-function rankItems(items) {
+function itemDedupKey(item) {
+  if (item.link) {
+    try {
+      const parsed = new URL(normalizeUrl(item.link));
+      const host = parsed.hostname.replace(/^www\./, '').toLowerCase();
+      const pathname = parsed.pathname.replace(/^\/zh-Hans-CN\//i, '/').replace(/\/+$/, '').toLowerCase();
+      return `${host}${pathname}`;
+    } catch {
+      return normalizeUrl(item.link);
+    }
+  }
+  return `${item.source}:${item.titleOriginal || item.title}`;
+}
+
+function dedupeAndSortItems(items) {
   const seen = new Set();
-  const ranked = items
+  return [...items]
+    .sort((a, b) => parseDate(b.publishedAt) - parseDate(a.publishedAt))
     .filter((item) => {
-      const key = item.link || `${item.source}:${item.title}`;
+      const key = itemDedupKey(item);
       if (seen.has(key)) return false;
       seen.add(key);
       return true;
-    })
-    .sort((a, b) => parseDate(b.publishedAt) - parseDate(a.publishedAt));
+    });
+}
+
+function rankItems(items, excludedKeys = new Set()) {
+  const ranked = dedupeAndSortItems(items).filter((item) => !excludedKeys.has(itemDedupKey(item)));
 
   const selected = [];
   const selectedKeys = new Set();
@@ -613,13 +906,13 @@ function rankItems(items) {
     if (count >= limit) continue;
 
     selected.push(item);
-    selectedKeys.add(item.link || `${item.source}:${item.title}`);
+    selectedKeys.add(itemDedupKey(item));
     categoryCounts.set(category, count + 1);
     if (selected.length >= MAX_ITEMS) return selected;
   }
 
   for (const item of ranked) {
-    const key = item.link || `${item.source}:${item.title}`;
+    const key = itemDedupKey(item);
     if (selectedKeys.has(key)) continue;
 
     selected.push(item);
@@ -629,12 +922,56 @@ function rankItems(items) {
   return selected;
 }
 
-async function translateNewsItems(items) {
+async function translateNewsItems(items, translationCache) {
   const translated = [];
   for (const item of items) {
-    translated.push(await translateNewsItem(item));
+    translated.push(await translateNewsItem(item, translationCache));
   }
   return translated;
+}
+
+function buildTranslationCache(previousPayload) {
+  const cache = new Map();
+  const previousItems = [
+    ...(Array.isArray(previousPayload?.items) ? previousPayload.items : []),
+    ...((previousPayload?.frontierReleases?.groups || []).flatMap((group) => group.items || []))
+  ];
+
+  for (const item of previousItems) {
+    if (item?.link) {
+      cache.set(normalizeUrl(item.link), item);
+    }
+  }
+  return cache;
+}
+
+async function buildFrontierReleases(fetchedItems, previousPayload, translationCache) {
+  const previousGroups = new Map(
+    (previousPayload?.frontierReleases?.groups || []).map((group) => [group.id, group.items || []])
+  );
+
+  const groups = [];
+  for (const org of FRONTIER_ORGS) {
+    const fresh = dedupeAndSortItems(fetchedItems.filter((item) => item.frontierOrgId === org.id));
+    const fallback = previousGroups.get(org.id) || [];
+    const chosen = (fresh.length > 0 ? fresh : fallback).slice(0, FRONTIER_ITEMS_PER_ORG);
+    const translatedItems = await translateNewsItems(chosen, translationCache);
+
+    groups.push({
+      id: org.id,
+      name: org.name,
+      description: org.description,
+      homepage: org.homepage,
+      links: org.links,
+      items: translatedItems
+    });
+  }
+
+  return {
+    updatedAt: new Date().toISOString(),
+    perOrgLimit: FRONTIER_ITEMS_PER_ORG,
+    groups
+  };
 }
 
 function makeRankedItems(items, scoreKey, limit = items.length) {
@@ -925,11 +1262,18 @@ async function main() {
         .join(' - ')
     }));
 
-  const previousItems = await readPreviousNews();
-  const items = await translateNewsItems(rankItems([...fetchedItems, ...previousItems]));
+  const previousPayload = await readPreviousNewsPayload();
+  const previousItems = Array.isArray(previousPayload?.items) ? previousPayload.items : [];
+  const translationCache = buildTranslationCache(previousPayload);
+  const frontierReleases = await buildFrontierReleases(fetchedItems, previousPayload, translationCache);
+  const frontierKeys = new Set(
+    frontierReleases.groups.flatMap((group) => group.items.map((item) => itemDedupKey(item)))
+  );
+  const items = await translateNewsItems(rankItems([...fetchedItems, ...previousItems], frontierKeys), translationCache);
   const payload = {
     updatedAt: new Date().toISOString(),
     count: items.length,
+    frontierReleases,
     sources: SOURCES.map(({ name, homepage, category }) => ({ name, homepage, category })),
     failures,
     items

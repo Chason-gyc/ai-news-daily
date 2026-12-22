@@ -1,5 +1,8 @@
 const list = document.querySelector('#newsList');
 const emptyState = document.querySelector('#emptyState');
+const frontierGrid = document.querySelector('#frontierGrid');
+const frontierEmptyState = document.querySelector('#frontierEmptyState');
+const frontierMeta = document.querySelector('#frontierMeta');
 const updatedAt = document.querySelector('#updatedAt');
 const count = document.querySelector('#count');
 const sources = document.querySelector('#sources');
@@ -29,6 +32,113 @@ function formatDate(value) {
 function pickChineseText(...values) {
   const texts = values.filter(Boolean);
   return texts.find((value) => /[\u3400-\u9fff]/.test(value)) || texts[0] || '';
+}
+
+function formatShortDate(value) {
+  if (!value) return '未知日期';
+  return new Intl.DateTimeFormat('zh-CN', {
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(new Date(value));
+}
+
+function renderFrontierReleases(frontierData) {
+  frontierGrid.replaceChildren();
+  const groups = Array.isArray(frontierData?.groups) ? frontierData.groups : [];
+  const totalItems = groups.reduce((sum, group) => sum + (group.items?.length || 0), 0);
+  const perOrg = frontierData?.perOrgLimit || 3;
+
+  frontierMeta.textContent = totalItems > 0 ? `共 ${totalItems} 条 · 每家最新 ${perOrg} 条` : `每家最新 ${perOrg} 条`;
+  frontierEmptyState.hidden = totalItems > 0;
+
+  for (const group of groups) {
+    const card = document.createElement('article');
+    card.className = `frontier-card frontier-card--${group.id || 'default'}`;
+
+    const header = document.createElement('header');
+    header.className = 'frontier-header';
+
+    const titleWrap = document.createElement('div');
+    const heading = document.createElement('h3');
+    heading.textContent = group.name;
+
+    const desc = document.createElement('p');
+    desc.className = 'frontier-desc';
+    desc.textContent = group.description || '';
+    titleWrap.append(heading, desc);
+
+    const linksWrap = document.createElement('div');
+    linksWrap.className = 'frontier-links';
+    const links = Array.isArray(group.links) && group.links.length > 0
+      ? group.links
+      : group.homepage
+        ? [{ label: '官方入口', url: group.homepage }]
+        : [];
+
+    for (const entry of links) {
+      const anchor = document.createElement('a');
+      anchor.href = entry.url;
+      anchor.target = '_blank';
+      anchor.rel = 'noreferrer';
+      anchor.textContent = `${entry.label} ↗`;
+      linksWrap.append(anchor);
+    }
+
+    header.append(titleWrap, linksWrap);
+
+    const itemsList = document.createElement('ul');
+    itemsList.className = 'frontier-list';
+
+    if (!group.items || group.items.length === 0) {
+      const emptyItem = document.createElement('li');
+      emptyItem.className = 'frontier-empty-item';
+      emptyItem.textContent = '本次暂未抓取到最新更新，可点击上方官方入口查看。';
+      itemsList.append(emptyItem);
+    } else {
+      for (const item of group.items) {
+        const li = document.createElement('li');
+        li.className = 'frontier-item';
+
+        const metaRow = document.createElement('div');
+        metaRow.className = 'frontier-item-meta';
+
+        const dateSpan = document.createElement('span');
+        dateSpan.className = 'frontier-date';
+        dateSpan.textContent = formatShortDate(item.publishedAt);
+        metaRow.append(dateSpan);
+
+        if (item.tag) {
+          const tagSpan = document.createElement('span');
+          tagSpan.className = 'frontier-tag';
+          tagSpan.textContent = item.tag;
+          metaRow.append(tagSpan);
+        }
+
+        const link = document.createElement('a');
+        link.className = 'frontier-item-title';
+        link.href = item.link;
+        link.target = '_blank';
+        link.rel = 'noreferrer';
+        link.textContent = pickChineseText(item.titleZh, item.title, item.titleOriginal);
+
+        li.append(metaRow, link);
+
+        const summaryText = pickChineseText(item.summaryZh, item.summary, item.summaryOriginal);
+        if (summaryText) {
+          const summary = document.createElement('p');
+          summary.className = 'frontier-item-summary';
+          summary.textContent = summaryText;
+          li.append(summary);
+        }
+
+        itemsList.append(li);
+      }
+    }
+
+    card.append(header, itemsList);
+    frontierGrid.append(card);
+  }
 }
 
 function renderNews(items) {
@@ -192,10 +302,12 @@ async function loadNews() {
 
     const data = await response.json();
     updatedAt.textContent = `更新时间：${formatDate(data.updatedAt)}`;
+    renderFrontierReleases(data.frontierReleases);
     renderNews(data.items || []);
     renderSources(data.sources || []);
   } catch {
     updatedAt.textContent = '尚未生成数据';
+    renderFrontierReleases(null);
     renderNews([]);
     renderSources([]);
   }

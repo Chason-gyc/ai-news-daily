@@ -39,11 +39,11 @@ npm run fetch:insecure
 data/news.json
 ```
 
-页面每次读取该文件，只展示按发布时间和来源类别均衡后的前 10 条。
+页面每次读取该文件，顶部独立展示第一阵营（OpenAI、Google DeepMind、Anthropic）每家最新 3 条官方发布，下方展示去重且按发布时间和来源类别均衡后的前 10 条全网 AI 综合动态。
 
 ## 当前采集源
 
-- 公司/实验室：OpenAI Blog、Google DeepMind、Anthropic News、Microsoft AI Blog
+- 公司/实验室：OpenAI 官方新闻（RSS + 中文新闻页）、Google DeepMind（DeepMind Blog RSS + Google Gemini 官方博客 RSS，附 Gemini 模型页直达入口）、Anthropic News（官网新闻页直连解析）、Microsoft AI Blog
 - 产业媒体：VentureBeat AI、MIT Technology Review AI、The Decoder
 - 高层言论：Dwarkesh Podcast
 - 算力生态：NVIDIA Newsroom、NVIDIA Blog
