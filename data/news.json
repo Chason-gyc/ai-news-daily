@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T01:46:21.300Z",
+  "updatedAt": "2026-12-22T02:02:07.358Z",
   "count": 10,
   "frontierReleases": {
-    "updatedAt": "2026-12-22T01:46:21.280Z",
+    "updatedAt": "2026-12-22T02:02:07.341Z",
     "perOrgLimit": 3,
     "groups": [
       {
@@ -154,7 +154,7 @@
             "frontierOrgId": "anthropic",
             "tag": "Policy",
             "summary": "我们从将一个前沿模型排除在能力研究之外 14 天中学到了什么。",
-            "publishedAt": "2026-12-20T16:00:00.000Z",
+            "publishedAt": "2026-12-21T00:00:00.000Z",
             "titleOriginal": "Piloting a speed limit on AI self-improvement",
             "summaryOriginal": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
             "titleZh": "对人工智能自我完善进行限速试点",
@@ -170,7 +170,7 @@
             "frontierOrgId": "anthropic",
             "tag": "Policy",
             "summary": "我们更新了Claude的宪章，其中描述了我们在训练Claude时所期望的性格和行为。",
-            "publishedAt": "2026-12-20T16:00:00.000Z",
+            "publishedAt": "2026-12-21T00:00:00.000Z",
             "titleOriginal": "Updating Claude’s constitution",
             "summaryOriginal": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
             "titleZh": "更新 Claude 的章程",
@@ -186,7 +186,7 @@
             "frontierOrgId": "anthropic",
             "tag": "Announcements",
             "summary": "用于编码、分析和可视化工作的更智能的模型。Claude Opus 5.6 为复杂的编码、知识工作和交互式产物带来了新的深度，而 Claude Sonnet 5.6 则为日常报告、评审和业务提供了更高的质量。",
-            "publishedAt": "2026-12-20T16:00:00.000Z",
+            "publishedAt": "2026-12-21T00:00:00.000Z",
             "titleOriginal": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
             "summaryOriginal": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bu",
             "titleZh": "隆重推出 Claude Opus 5.6 和 Claude Sonnet 5.6",
@@ -279,7 +279,20 @@
       "category": "视频/访谈"
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Microsoft AI Blog",
+      "message": "https://blogs.microsoft.com/ai/feed/ returned HTTP 410"
+    },
+    {
+      "source": "VentureBeat AI",
+      "message": "https://venturebeat.com/category/ai/feed/ returned HTTP 429"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "message": "https://api.substack.com/feed/podcast/69345.rss returned HTTP 403"
+    }
+  ],
   "items": [
     {
       "title": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，提升了计算机使用和空间推理能力",
