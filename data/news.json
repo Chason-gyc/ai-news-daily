@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T05:54:38.275Z",
+  "updatedAt": "2026-12-25T05:46:33.238Z",
   "count": 10,
   "frontierReleases": {
-    "updatedAt": "2026-12-24T05:54:24.064Z",
+    "updatedAt": "2026-12-25T05:46:20.028Z",
     "perOrgLimit": 3,
     "groups": [
       {
@@ -18,7 +18,7 @@
         ],
         "items": [
           {
-            "title": "生机勃勃的世界",
+            "title": "让世界动起来",
             "link": "https://openai.com/zh-Hans-CN/index/animating-worlds/",
             "source": "OpenAI 官方新闻",
             "sourceHome": "https://openai.com/zh-Hans-CN/news/",
@@ -28,7 +28,7 @@
             "summary": "更深入地预览艺术家如何使用人工智能来创作和完善可完全编辑的动画。",
             "publishedAt": "2026-12-23T00:00:00.000Z",
             "titleOriginal": "Animating worlds",
-            "titleZh": "生机勃勃的世界",
+            "titleZh": "让世界动起来",
             "summaryOriginal": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
             "summaryZh": "更深入地预览艺术家如何使用人工智能来创作和完善可完全编辑的动画。",
             "language": "zh-CN"
@@ -293,61 +293,117 @@
       "message": "https://api.substack.com/feed/podcast/69345.rss returned HTTP 403"
     },
     {
+      "source": "OpenAI YouTube",
+      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A returned HTTP 503"
+    },
+    {
       "source": "Google DeepMind YouTube",
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A returned HTTP 503"
     },
     {
       "source": "Anthropic YouTube",
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA returned HTTP 503"
+    },
+    {
+      "source": "NVIDIA Developer YouTube",
+      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw returned HTTP 503"
     }
   ],
   "items": [
     {
-      "title": "（为什么）人工智能模型不诚实？",
-      "link": "https://arxiv.org/abs/2612.37768",
+      "title": "语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么",
+      "link": "https://arxiv.org/abs/2612.39780",
       "source": "arXiv cs.AI",
       "sourceHome": "https://arxiv.org/list/cs.AI/recent",
       "category": "研究论文",
       "frontierOrgId": null,
       "tag": "cs.AI",
-      "summary": "arXiv:2612.37768v1 公告类型：新摘要：当受到压力时，大型语言模型可能会生成与自身内部信念相悖的“不诚实”陈述。先前的研究将模型的“不诚实”归因于奖励迎合性回答的训练。",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "titleOriginal": "(Why) Are AI Models Dishonest?",
-      "summaryOriginal": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable ",
-      "titleZh": "（为什么）人工智能模型不诚实？",
-      "summaryZh": "arXiv:2612.37768v1 公告类型：新摘要：当受到压力时，大型语言模型可能会生成与自身内部信念相悖的“不诚实”陈述。先前的研究将模型的“不诚实”归因于奖励迎合性回答的训练。",
+      "summary": "arXiv:2612.39780v1 公告类型：新摘要：近期研究表明，语言模型智能体可以直接从神经网络的权重推断其属性。对于生物序列模型，我们通常关心模型学到了什么。",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "titleOriginal": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "summaryOriginal": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model lear",
+      "titleZh": "语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么",
+      "summaryZh": "arXiv:2612.39780v1 公告类型：新摘要：近期研究表明，语言模型智能体可以直接从神经网络的权重推断其属性。对于生物序列模型，我们通常关心模型学到了什么。",
       "language": "zh-CN"
     },
     {
-      "title": "生产工程基准（PEB）：在实时生产系统中对 AI 代理进行分级",
-      "link": "https://arxiv.org/abs/2612.37838",
+      "title": "安全的自动化研究",
+      "link": "https://arxiv.org/abs/2612.39815",
       "source": "arXiv cs.AI",
       "sourceHome": "https://arxiv.org/list/cs.AI/recent",
       "category": "研究论文",
       "frontierOrgId": null,
       "tag": "cs.AI",
-      "summary": "arXiv:2612.37838v1 公告类型：新摘要：人工智能代理正越来越多地用于复杂的现实世界工程工作。然而，当前的前沿基准仍采用固定测试在静态环境中对它们进行评级，导致许多生产级……",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "titleOriginal": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "summaryOriginal": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grad",
-      "titleZh": "生产工程基准（PEB）：在实时生产系统中对 AI 代理进行分级",
-      "summaryZh": "arXiv:2612.37838v1 公告类型：新摘要：人工智能代理正越来越多地用于复杂的现实世界工程工作。然而，当前的前沿基准仍采用固定测试在静态环境中对它们进行评级，导致许多生产级……",
+      "summary": "arXiv:2612.39815v1 公告类型：新摘要：随着人工智能系统在推理和问题解决方面接近人类水平的能力，我们面临着一个前所未有的机遇：对齐研究的自动化。本论文重新阐释了超级对齐",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "titleOriginal": "Safe Automated Research",
+      "summaryOriginal": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalig",
+      "titleZh": "安全的自动化研究",
+      "summaryZh": "arXiv:2612.39815v1 公告类型：新摘要：随着人工智能系统在推理和问题解决方面接近人类水平的能力，我们面临着一个前所未有的机遇：对齐研究的自动化。本论文重新阐释了超级对齐",
       "language": "zh-CN"
     },
     {
-      "title": "叙事供应链：跨 LLM 训练、提炼和部署移交的范围界定行为安全证据",
-      "link": "https://arxiv.org/abs/2612.37840",
+      "title": "纳米医学基础模型的设计与分析",
+      "link": "https://arxiv.org/abs/2612.39824",
       "source": "arXiv cs.AI",
       "sourceHome": "https://arxiv.org/list/cs.AI/recent",
       "category": "研究论文",
       "frontierOrgId": null,
       "tag": "cs.AI",
-      "summary": "arXiv:2612.37840v1 公告类型：新文摘：关于大型语言模型（LLM）行为的安全声明得到了对特定系统状态评估的支持，但这些声明后来被用于证明的系统却在不断变化。",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "titleOriginal": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "summaryOriginal": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changi",
-      "titleZh": "叙事供应链：跨 LLM 训练、提炼和部署移交的范围界定行为安全证据",
-      "summaryZh": "arXiv:2612.37840v1 公告类型：新文摘：关于大型语言模型（LLM）行为的安全声明得到了对特定系统状态评估的支持，但这些声明后来被用于证明的系统却在不断变化。",
+      "summary": "arXiv:2612.39824v1 公告类型：新 摘要：本研究提出了一种可复现的工作流程，用于从头开始设计和分析用于医学问答（QA）的1亿参数以下纯解码器语言模型（LM）。该工作流程",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "titleOriginal": "Design and Analysis of Nano Medical Foundation Models",
+      "summaryOriginal": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workf",
+      "titleZh": "纳米医学基础模型的设计与分析",
+      "summaryZh": "arXiv:2612.39824v1 公告类型：新 摘要：本研究提出了一种可复现的工作流程，用于从头开始设计和分析用于医学问答（QA）的1亿参数以下纯解码器语言模型（LM）。该工作流程",
+      "language": "zh-CN"
+    },
+    {
+      "title": "Claude Code 的创造者 Boris Cherny 如何通过自己的工具改变工作方式",
+      "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI in practice",
+      "summary": "Claude Code的创建者Boris Cherny有95%的工作是在云端完成的。他不会详细说明每个步骤，而是将整块工作交给以自动模式运行的独立会话。在Anthropic，Claude现在负责大多数代码评审工作，并",
+      "publishedAt": "2026-12-24T15:01:33.000Z",
+      "titleOriginal": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "summaryOriginal": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and ",
+      "titleZh": "Claude Code 的创造者 Boris Cherny 如何通过自己的工具改变工作方式",
+      "summaryZh": "Claude Code的创建者Boris Cherny有95%的工作是在云端完成的。他不会详细说明每个步骤，而是将整块工作交给以自动模式运行的独立会话。在Anthropic，Claude现在负责大多数代码评审工作，并",
+      "language": "zh-CN"
+    },
+    {
+      "title": "Gemini Helium for Cyber是Google最新的网络防御人工智能模型",
+      "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI in practice",
+      "summary": "Google 用于网络防御的新型 AI 模型 Gemini Helium for cyber 旨在并行协调多个子代理。Google 表示，在 CWE-Bench v2 上，该模型修补安全漏洞的效果几乎与更大的 Neon 模型一样好，但计算成本只有后者的一半。",
+      "publishedAt": "2026-12-24T11:46:27.000Z",
+      "titleOriginal": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "summaryOriginal": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the ",
+      "titleZh": "Gemini Helium for Cyber是Google最新的网络防御人工智能模型",
+      "summaryZh": "Google 用于网络防御的新型 AI 模型 Gemini Helium for cyber 旨在并行协调多个子代理。Google 表示，在 CWE-Bench v2 上，该模型修补安全漏洞的效果几乎与更大的 Neon 模型一样好，但计算成本只有后者的一半。",
+      "language": "zh-CN"
+    },
+    {
+      "title": "Anthropic 要求 Claude 资助申请人放弃对类似独立研究的索赔",
+      "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI in practice",
+      "summary": "Anthropic的探索资助计划要求申请人放弃因与公司独立开展的研究存在相似性而提出的任何索赔。条款中没有任何内容要求Anthropic在任何领域停止独立工作。",
+      "publishedAt": "2026-12-24T11:23:16.000Z",
+      "titleOriginal": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "summaryOriginal": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. ",
+      "titleZh": "Anthropic 要求 Claude 资助申请人放弃对类似独立研究的索赔",
+      "summaryZh": "Anthropic的探索资助计划要求申请人放弃因与公司独立开展的研究存在相似性而提出的任何索赔。条款中没有任何内容要求Anthropic在任何领域停止独立工作。",
       "language": "zh-CN"
     },
     {
@@ -367,22 +423,6 @@
       "language": "zh-CN"
     },
     {
-      "title": "Anthropic的“影子公司”AI代理展示了工作未来的奇异之处",
-      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "The Decoder",
-      "sourceHome": "https://the-decoder.com/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "AI in practice",
-      "summary": "Anthropic的可扩展监督主管Samuel Marks表示，几个月来，该公司没有一名员工自己编写过代码。相反，庞大的代理团队负责处理大部分工作。代理每天在彼此之间交换的消息比",
-      "publishedAt": "2026-12-23T20:23:10.000Z",
-      "titleOriginal": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "summaryOriginal": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day t",
-      "titleZh": "Anthropic的“影子公司”AI代理展示了工作未来的奇异之处",
-      "summaryZh": "Anthropic的可扩展监督主管Samuel Marks表示，几个月来，该公司没有一名员工自己编写过代码。相反，庞大的代理团队负责处理大部分工作。代理每天在彼此之间交换的消息比",
-      "language": "zh-CN"
-    },
-    {
       "title": "网络防御的开源工具。🦾",
       "link": "https://www.youtube.com/shorts/UN-adq4Lj9E",
       "source": "NVIDIA Developer YouTube",
@@ -396,38 +436,6 @@
       "summaryOriginal": "",
       "titleZh": "网络防御的开源工具。🦾",
       "summaryZh": "",
-      "language": "zh-CN"
-    },
-    {
-      "title": "查看我们对边境死亡事件调查背后的数据",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Technology Review AI",
-      "sourceHome": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "Artificial intelligence",
-      "summary": "我们调查了为什么在一些配备了美国最先进的监控技术来监视美墨边境的地区，仍有人员死亡。这项调查意味着我们需要处理大量数据。现在，《麻省理工科技评论》正在让这些数据可供其他人使用。",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "titleOriginal": "See the data behind our investigation of deaths at the border",
-      "summaryOriginal": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for othe",
-      "titleZh": "查看我们对边境死亡事件调查背后的数据",
-      "summaryZh": "我们调查了为什么在一些配备了美国最先进的监控技术来监视美墨边境的地区，仍有人员死亡。这项调查意味着我们需要处理大量数据。现在，《麻省理工科技评论》正在让这些数据可供其他人使用。",
-      "language": "zh-CN"
-    },
-    {
-      "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review AI",
-      "sourceHome": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "Artificial intelligence",
-      "summary": "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县验尸官办公室的电话。电话那头的调查员向拉米雷斯详细说明了尸检结果。拉米雷斯知道他的儿子埃德森已经越过了美墨边境。",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "titleOriginal": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summaryOriginal": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexic",
-      "titleZh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
-      "summaryZh": "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县验尸官办公室的电话。电话那头的调查员向拉米雷斯详细说明了尸检结果。拉米雷斯知道他的儿子埃德森已经越过了美墨边境。",
       "language": "zh-CN"
     },
     {
