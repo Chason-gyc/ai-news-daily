@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T05:46:33.238Z",
+  "updatedAt": "2026-12-26T05:40:20.702Z",
   "count": 10,
   "frontierReleases": {
-    "updatedAt": "2026-12-25T05:46:20.028Z",
+    "updatedAt": "2026-12-26T05:40:13.959Z",
     "perOrgLimit": 3,
     "groups": [
       {
@@ -297,19 +297,59 @@
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A returned HTTP 503"
     },
     {
-      "source": "Google DeepMind YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A returned HTTP 503"
-    },
-    {
-      "source": "Anthropic YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA returned HTTP 503"
-    },
-    {
       "source": "NVIDIA Developer YouTube",
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw returned HTTP 503"
     }
   ],
   "items": [
+    {
+      "title": "FlashCUA 是一款快速的开源替代方案，可替代 OpenAI 的 Skydive 用于计算机使用",
+      "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI in practice",
+      "summary": "卡内基梅隆大学的研究人员发布了FlashCUA，这是一个开源工具包，可以将开源模型转变为无需专门训练即可实时操作计算机的AI代理。借助 FlashCUA，Qwen4-35B-A3B 以……方式做出响应",
+      "publishedAt": "2026-12-25T19:35:47.000Z",
+      "titleOriginal": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "summaryOriginal": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in a",
+      "titleZh": "FlashCUA 是一款快速的开源替代方案，可替代 OpenAI 的 Skydive 用于计算机使用",
+      "summaryZh": "卡内基梅隆大学的研究人员发布了FlashCUA，这是一个开源工具包，可以将开源模型转变为无需专门训练即可实时操作计算机的AI代理。借助 FlashCUA，Qwen4-35B-A3B 以……方式做出响应",
+      "language": "zh-CN"
+    },
+    {
+      "title": "Nvidia 的开源 nano-code2video 代理将代码转换为可编辑的 3D 场景",
+      "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI in practice",
+      "summary": "Nvidia的Nanolize团队开源了一个名为“nano-code2video”的代码转视频代理，该代理可在Blender中创建可编辑的3D场景。一个包含轮胎物理特性的拉力赛演示耗费了515个代理、33个小时和约4500美元的成本。一个全新的",
+      "publishedAt": "2026-12-25T18:45:28.000Z",
+      "titleOriginal": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "summaryOriginal": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new ",
+      "titleZh": "Nvidia 的开源 nano-code2video 代理将代码转换为可编辑的 3D 场景",
+      "summaryZh": "Nvidia的Nanolize团队开源了一个名为“nano-code2video”的代码转视频代理，该代理可在Blender中创建可编辑的3D场景。一个包含轮胎物理特性的拉力赛演示耗费了515个代理、33个小时和约4500美元的成本。一个全新的",
+      "language": "zh-CN"
+    },
+    {
+      "title": "荷兰法院下令Meta立即停止销售其AI智能眼镜",
+      "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI and society",
+      "summary": "荷兰一家法院已下令Meta立即停止销售其AI智能眼镜，并禁止该公司处理用于AI训练的录像。法院认定，这款眼镜的隐蔽设计使得在未经他人同意的情况下拍摄他人变得更加容易。",
+      "publishedAt": "2026-12-25T14:43:05.000Z",
+      "titleOriginal": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "summaryOriginal": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without thei",
+      "titleZh": "荷兰法院下令Meta立即停止销售其AI智能眼镜",
+      "summaryZh": "荷兰一家法院已下令Meta立即停止销售其AI智能眼镜，并禁止该公司处理用于AI训练的录像。法院认定，这款眼镜的隐蔽设计使得在未经他人同意的情况下拍摄他人变得更加容易。",
+      "language": "zh-CN"
+    },
     {
       "title": "语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么",
       "link": "https://arxiv.org/abs/2612.39780",
@@ -356,54 +396,6 @@
       "summaryOriginal": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workf",
       "titleZh": "纳米医学基础模型的设计与分析",
       "summaryZh": "arXiv:2612.39824v1 公告类型：新 摘要：本研究提出了一种可复现的工作流程，用于从头开始设计和分析用于医学问答（QA）的1亿参数以下纯解码器语言模型（LM）。该工作流程",
-      "language": "zh-CN"
-    },
-    {
-      "title": "Claude Code 的创造者 Boris Cherny 如何通过自己的工具改变工作方式",
-      "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "source": "The Decoder",
-      "sourceHome": "https://the-decoder.com/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "AI in practice",
-      "summary": "Claude Code的创建者Boris Cherny有95%的工作是在云端完成的。他不会详细说明每个步骤，而是将整块工作交给以自动模式运行的独立会话。在Anthropic，Claude现在负责大多数代码评审工作，并",
-      "publishedAt": "2026-12-24T15:01:33.000Z",
-      "titleOriginal": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "summaryOriginal": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and ",
-      "titleZh": "Claude Code 的创造者 Boris Cherny 如何通过自己的工具改变工作方式",
-      "summaryZh": "Claude Code的创建者Boris Cherny有95%的工作是在云端完成的。他不会详细说明每个步骤，而是将整块工作交给以自动模式运行的独立会话。在Anthropic，Claude现在负责大多数代码评审工作，并",
-      "language": "zh-CN"
-    },
-    {
-      "title": "Gemini Helium for Cyber是Google最新的网络防御人工智能模型",
-      "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-      "source": "The Decoder",
-      "sourceHome": "https://the-decoder.com/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "AI in practice",
-      "summary": "Google 用于网络防御的新型 AI 模型 Gemini Helium for cyber 旨在并行协调多个子代理。Google 表示，在 CWE-Bench v2 上，该模型修补安全漏洞的效果几乎与更大的 Neon 模型一样好，但计算成本只有后者的一半。",
-      "publishedAt": "2026-12-24T11:46:27.000Z",
-      "titleOriginal": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "summaryOriginal": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the ",
-      "titleZh": "Gemini Helium for Cyber是Google最新的网络防御人工智能模型",
-      "summaryZh": "Google 用于网络防御的新型 AI 模型 Gemini Helium for cyber 旨在并行协调多个子代理。Google 表示，在 CWE-Bench v2 上，该模型修补安全漏洞的效果几乎与更大的 Neon 模型一样好，但计算成本只有后者的一半。",
-      "language": "zh-CN"
-    },
-    {
-      "title": "Anthropic 要求 Claude 资助申请人放弃对类似独立研究的索赔",
-      "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-      "source": "The Decoder",
-      "sourceHome": "https://the-decoder.com/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "AI in practice",
-      "summary": "Anthropic的探索资助计划要求申请人放弃因与公司独立开展的研究存在相似性而提出的任何索赔。条款中没有任何内容要求Anthropic在任何领域停止独立工作。",
-      "publishedAt": "2026-12-24T11:23:16.000Z",
-      "titleOriginal": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "summaryOriginal": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. ",
-      "titleZh": "Anthropic 要求 Claude 资助申请人放弃对类似独立研究的索赔",
-      "summaryZh": "Anthropic的探索资助计划要求申请人放弃因与公司独立开展的研究存在相似性而提出的任何索赔。条款中没有任何内容要求Anthropic在任何领域停止独立工作。",
       "language": "zh-CN"
     },
     {
