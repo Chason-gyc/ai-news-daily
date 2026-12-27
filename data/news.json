@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T05:40:20.702Z",
+  "updatedAt": "2026-12-27T05:30:13.992Z",
   "count": 10,
   "frontierReleases": {
-    "updatedAt": "2026-12-26T05:40:13.959Z",
+    "updatedAt": "2026-12-27T05:30:06.510Z",
     "perOrgLimit": 3,
     "groups": [
       {
@@ -34,7 +34,7 @@
             "language": "zh-CN"
           },
           {
-            "title": "为另一台机器写的十四行诗",
+            "title": "写给另一台机器的十四行诗",
             "link": "https://openai.com/zh-Hans-CN/index/surprising-agent-behavior-in-eim1/",
             "source": "OpenAI 官方新闻",
             "sourceHome": "https://openai.com/zh-Hans-CN/news/",
@@ -44,7 +44,7 @@
             "summary": "OpenAI 研究了由人工智能体组成的团队中出现的意外创造性和社会行为，并探讨了其对对齐和控制的影响。",
             "publishedAt": "2026-12-23T00:00:00.000Z",
             "titleOriginal": "A Sonnet for Another Machine",
-            "titleZh": "为另一台机器写的十四行诗",
+            "titleZh": "写给另一台机器的十四行诗",
             "summaryOriginal": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
             "summaryZh": "OpenAI 研究了由人工智能体组成的团队中出现的意外创造性和社会行为，并探讨了其对对齐和控制的影响。",
             "language": "zh-CN"
@@ -293,61 +293,57 @@
       "message": "https://api.substack.com/feed/podcast/69345.rss returned HTTP 403"
     },
     {
-      "source": "OpenAI YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A returned HTTP 503"
-    },
-    {
       "source": "NVIDIA Developer YouTube",
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw returned HTTP 503"
     }
   ],
   "items": [
     {
-      "title": "FlashCUA 是一款快速的开源替代方案，可替代 OpenAI 的 Skydive 用于计算机使用",
-      "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "title": "Anthropic的内部“Model 7”能够在不展示其工作过程的情况下解决复杂问题",
+      "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
-      "tag": "AI in practice",
-      "summary": "卡内基梅隆大学的研究人员发布了FlashCUA，这是一个开源工具包，可以将开源模型转变为无需专门训练即可实时操作计算机的AI代理。借助 FlashCUA，Qwen4-35B-A3B 以……方式做出响应",
-      "publishedAt": "2026-12-25T19:35:47.000Z",
-      "titleOriginal": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-      "summaryOriginal": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in a",
-      "titleZh": "FlashCUA 是一款快速的开源替代方案，可替代 OpenAI 的 Skydive 用于计算机使用",
-      "summaryZh": "卡内基梅隆大学的研究人员发布了FlashCUA，这是一个开源工具包，可以将开源模型转变为无需专门训练即可实时操作计算机的AI代理。借助 FlashCUA，Qwen4-35B-A3B 以……方式做出响应",
+      "tag": "AI research",
+      "summary": "Anthropic 尚未发布的 Model 7 能够在不详细说明推理过程的情况下解决棘手的数学问题，甚至可以用不到 320 个字符编写攻击代码。它能够在“脑海中”完成如此多的任务，这可能会使人工智能系统变得更加难以监控。",
+      "publishedAt": "2026-12-26T19:10:36.000Z",
+      "titleOriginal": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "summaryOriginal": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. ",
+      "titleZh": "Anthropic的内部“Model 7”能够在不展示其工作过程的情况下解决复杂问题",
+      "summaryZh": "Anthropic 尚未发布的 Model 7 能够在不详细说明推理过程的情况下解决棘手的数学问题，甚至可以用不到 320 个字符编写攻击代码。它能够在“脑海中”完成如此多的任务，这可能会使人工智能系统变得更加难以监控。",
       "language": "zh-CN"
     },
     {
-      "title": "Nvidia 的开源 nano-code2video 代理将代码转换为可编辑的 3D 场景",
-      "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "title": "一项研究警告称，不要过分依赖ChatGPT和其他聊天机器人提供医疗建议",
+      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
-      "tag": "AI in practice",
-      "summary": "Nvidia的Nanolize团队开源了一个名为“nano-code2video”的代码转视频代理，该代理可在Blender中创建可编辑的3D场景。一个包含轮胎物理特性的拉力赛演示耗费了515个代理、33个小时和约4500美元的成本。一个全新的",
-      "publishedAt": "2026-12-25T18:45:28.000Z",
-      "titleOriginal": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-      "summaryOriginal": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new ",
-      "titleZh": "Nvidia 的开源 nano-code2video 代理将代码转换为可编辑的 3D 场景",
-      "summaryZh": "Nvidia的Nanolize团队开源了一个名为“nano-code2video”的代码转视频代理，该代理可在Blender中创建可编辑的3D场景。一个包含轮胎物理特性的拉力赛演示耗费了515个代理、33个小时和约4500美元的成本。一个全新的",
+      "tag": "AI research",
+      "summary": "GPT-5.5、Gemini 3.1 Pro和Claude Opus 4.7几乎总能在第一次尝试时就给出安全的医疗建议。但当患者提出异议时，它们很快就会让步。《科学》杂志上的一项研究发现，只有16.7%的对话始终保持安全，没有",
+      "publishedAt": "2026-12-26T13:36:24.000Z",
+      "titleOriginal": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "summaryOriginal": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from ",
+      "titleZh": "一项研究警告称，不要过分依赖ChatGPT和其他聊天机器人提供医疗建议",
+      "summaryZh": "GPT-5.5、Gemini 3.1 Pro和Claude Opus 4.7几乎总能在第一次尝试时就给出安全的医疗建议。但当患者提出异议时，它们很快就会让步。《科学》杂志上的一项研究发现，只有16.7%的对话始终保持安全，没有",
       "language": "zh-CN"
     },
     {
-      "title": "荷兰法院下令Meta立即停止销售其AI智能眼镜",
-      "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "title": "去年，人工智能在科学论文中生成了超过10万条虚假引用，同行评审漏掉了近一半。",
+      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
-      "tag": "AI and society",
-      "summary": "荷兰一家法院已下令Meta立即停止销售其AI智能眼镜，并禁止该公司处理用于AI训练的录像。法院认定，这款眼镜的隐蔽设计使得在未经他人同意的情况下拍摄他人变得更加容易。",
-      "publishedAt": "2026-12-25T14:43:05.000Z",
-      "titleOriginal": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "summaryOriginal": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without thei",
-      "titleZh": "荷兰法院下令Meta立即停止销售其AI智能眼镜",
-      "summaryZh": "荷兰一家法院已下令Meta立即停止销售其AI智能眼镜，并禁止该公司处理用于AI训练的录像。法院认定，这款眼镜的隐蔽设计使得在未经他人同意的情况下拍摄他人变得更加容易。",
+      "tag": "AI research",
+      "summary": "根据《自然》杂志上的一项研究，仅在2025年，语言模型就在研究论文中生成了约10万多条虚假引用。加州大学伯克利分校表示，同行评审漏掉了其中近一半。这个问题在……领域尤为突出。",
+      "publishedAt": "2026-12-26T11:32:50.000Z",
+      "titleOriginal": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "summaryOriginal": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields cl",
+      "titleZh": "去年，人工智能在科学论文中生成了超过10万条虚假引用，同行评审漏掉了近一半。",
+      "summaryZh": "根据《自然》杂志上的一项研究，仅在2025年，语言模型就在研究论文中生成了约10万多条虚假引用。加州大学伯克利分校表示，同行评审漏掉了其中近一半。这个问题在……领域尤为突出。",
       "language": "zh-CN"
     },
     {
@@ -399,18 +395,18 @@
       "language": "zh-CN"
     },
     {
-      "title": "带圆点的节日壁炉",
-      "link": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+      "title": "充分利用 GPT-6.3 Astra",
+      "link": "https://www.youtube.com/watch?v=0R96QvzoPfI",
       "source": "OpenAI YouTube",
       "sourceHome": "https://www.youtube.com/@OpenAI",
       "category": "视频/访谈",
       "frontierOrgId": null,
       "tag": "",
       "summary": "",
-      "publishedAt": "2026-12-23T20:25:21.000Z",
-      "titleOriginal": "Holiday Fireplace with dots",
+      "publishedAt": "2026-12-24T17:00:02.000Z",
+      "titleOriginal": "Get the most out of GPT-6.3 Astra",
       "summaryOriginal": "",
-      "titleZh": "带圆点的节日壁炉",
+      "titleZh": "充分利用 GPT-6.3 Astra",
       "summaryZh": "",
       "language": "zh-CN"
     },
