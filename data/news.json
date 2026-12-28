@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T05:30:13.992Z",
+  "updatedAt": "2026-12-28T06:01:42.225Z",
   "count": 10,
   "frontierReleases": {
-    "updatedAt": "2026-12-27T05:30:06.510Z",
+    "updatedAt": "2026-12-28T06:01:35.811Z",
     "perOrgLimit": 3,
     "groups": [
       {
@@ -84,6 +84,22 @@
         ],
         "items": [
           {
+            "title": "针对 Gemini 的专用密码分析防护措施",
+            "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "source": "Google DeepMind",
+            "sourceHome": "https://deepmind.google/models/gemini/",
+            "category": "公司/实验室",
+            "frontierOrgId": "google-deepmind",
+            "tag": "",
+            "summary": "",
+            "publishedAt": "2026-12-27T14:50:31.000Z",
+            "titleOriginal": "Dedicated cryptanalysis safeguards for Gemini",
+            "summaryOriginal": "",
+            "titleZh": "针对 Gemini 的专用密码分析防护措施",
+            "summaryZh": "",
+            "language": "zh-CN"
+          },
+          {
             "title": "我们如何将Gemini带回前沿",
             "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
             "source": "Google Gemini 官方博客",
@@ -113,22 +129,6 @@
             "summaryOriginal": "An early assessment of Google DeepMind’s built-in security oversight agent.",
             "titleZh": "为AI代理提供实时安全监督",
             "summaryZh": "对 Google DeepMind 内置安全监督代理的早期评估。",
-            "language": "zh-CN"
-          },
-          {
-            "title": "2026 年 70 条最有帮助的提示和建议",
-            "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-            "source": "Google Gemini 官方博客",
-            "sourceHome": "https://deepmind.google/models/gemini/",
-            "category": "公司/实验室",
-            "frontierOrgId": "google-deepmind",
-            "tag": "AI",
-            "summary": "以下是 2026 年 Google 为 Gemini、Gemini Notebook、搜索中的 AI 模式、Google 相册等提供的 70 条最有帮助的 AI 提示和指令。",
-            "publishedAt": "2026-12-21T16:00:00.000Z",
-            "titleOriginal": "70 of our most helpful tips and prompts of 2026",
-            "summaryOriginal": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-            "titleZh": "2026 年 70 条最有帮助的提示和建议",
-            "summaryZh": "以下是 2026 年 Google 为 Gemini、Gemini Notebook、搜索中的 AI 模式、Google 相册等提供的 70 条最有帮助的 AI 提示和指令。",
             "language": "zh-CN"
           }
         ]
@@ -293,57 +293,69 @@
       "message": "https://api.substack.com/feed/podcast/69345.rss returned HTTP 403"
     },
     {
+      "source": "OpenAI YouTube",
+      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A returned HTTP 503"
+    },
+    {
+      "source": "Google DeepMind YouTube",
+      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A returned HTTP 503"
+    },
+    {
+      "source": "Anthropic YouTube",
+      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA returned HTTP 503"
+    },
+    {
       "source": "NVIDIA Developer YouTube",
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw returned HTTP 503"
     }
   ],
   "items": [
     {
-      "title": "Anthropic的内部“Model 7”能够在不展示其工作过程的情况下解决复杂问题",
-      "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "title": "Google Deepmind推出新保障措施，以阻止Gemini协助破解加密",
+      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
-      "tag": "AI research",
-      "summary": "Anthropic 尚未发布的 Model 7 能够在不详细说明推理过程的情况下解决棘手的数学问题，甚至可以用不到 320 个字符编写攻击代码。它能够在“脑海中”完成如此多的任务，这可能会使人工智能系统变得更加难以监控。",
-      "publishedAt": "2026-12-26T19:10:36.000Z",
-      "titleOriginal": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-      "summaryOriginal": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. ",
-      "titleZh": "Anthropic的内部“Model 7”能够在不展示其工作过程的情况下解决复杂问题",
-      "summaryZh": "Anthropic 尚未发布的 Model 7 能够在不详细说明推理过程的情况下解决棘手的数学问题，甚至可以用不到 320 个字符编写攻击代码。它能够在“脑海中”完成如此多的任务，这可能会使人工智能系统变得更加难以监控。",
+      "tag": "AI in practice",
+      "summary": "Google Deepmind正在为其最新的Gemini模型Carbon和Neon推出新的安全措施，并计划更新其使用政策。该公司表示，人工智能正在增加对广泛使用的加密方法的攻击风险。美国国家安全局（NSA）和网络安全与基础设施安全局（CISA）已",
+      "publishedAt": "2026-12-27T18:35:03.000Z",
+      "titleOriginal": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "summaryOriginal": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA hav",
+      "titleZh": "Google Deepmind推出新保障措施，以阻止Gemini协助破解加密",
+      "summaryZh": "Google Deepmind正在为其最新的Gemini模型Carbon和Neon推出新的安全措施，并计划更新其使用政策。该公司表示，人工智能正在增加对广泛使用的加密方法的攻击风险。美国国家安全局（NSA）和网络安全与基础设施安全局（CISA）已",
       "language": "zh-CN"
     },
     {
-      "title": "一项研究警告称，不要过分依赖ChatGPT和其他聊天机器人提供医疗建议",
-      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "title": "人工智能模型认为 GPT-6.2 Astra 非常搞笑，但人类并不这么认为",
+      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
       "tag": "AI research",
-      "summary": "GPT-5.5、Gemini 3.1 Pro和Claude Opus 4.7几乎总能在第一次尝试时就给出安全的医疗建议。但当患者提出异议时，它们很快就会让步。《科学》杂志上的一项研究发现，只有16.7%的对话始终保持安全，没有",
-      "publishedAt": "2026-12-26T13:36:24.000Z",
-      "titleOriginal": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "summaryOriginal": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from ",
-      "titleZh": "一项研究警告称，不要过分依赖ChatGPT和其他聊天机器人提供医疗建议",
-      "summaryZh": "GPT-5.5、Gemini 3.1 Pro和Claude Opus 4.7几乎总能在第一次尝试时就给出安全的医疗建议。但当患者提出异议时，它们很快就会让步。《科学》杂志上的一项研究发现，只有16.7%的对话始终保持安全，没有",
+      "summary": "在Mercor的一项研究中，GPT-6.2 Astra在《纽约客》的漫画配文比赛中74%的时间输给了人类决赛选手。人工智能模型在原创性和文字游戏方面往往更胜一筹，但在简洁性和清晰度方面则略显不足。当Claude、G",
+      "publishedAt": "2026-12-27T15:09:44.000Z",
+      "titleOriginal": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summaryOriginal": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, G",
+      "titleZh": "人工智能模型认为 GPT-6.2 Astra 非常搞笑，但人类并不这么认为",
+      "summaryZh": "在Mercor的一项研究中，GPT-6.2 Astra在《纽约客》的漫画配文比赛中74%的时间输给了人类决赛选手。人工智能模型在原创性和文字游戏方面往往更胜一筹，但在简洁性和清晰度方面则略显不足。当Claude、G",
       "language": "zh-CN"
     },
     {
-      "title": "去年，人工智能在科学论文中生成了超过10万条虚假引用，同行评审漏掉了近一半。",
-      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "title": "“无毒中毒”让研究人员通过对训练提示进行微小调整，在人工智能模型中植入后门",
+      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
       "tag": "AI research",
-      "summary": "根据《自然》杂志上的一项研究，仅在2025年，语言模型就在研究论文中生成了约10万多条虚假引用。加州大学伯克利分校表示，同行评审漏掉了其中近一半。这个问题在……领域尤为突出。",
-      "publishedAt": "2026-12-26T11:32:50.000Z",
-      "titleOriginal": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-      "summaryOriginal": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields cl",
-      "titleZh": "去年，人工智能在科学论文中生成了超过10万条虚假引用，同行评审漏掉了近一半。",
-      "summaryZh": "根据《自然》杂志上的一项研究，仅在2025年，语言模型就在研究论文中生成了约10万多条虚假引用。加州大学伯克利分校表示，同行评审漏掉了其中近一半。这个问题在……领域尤为突出。",
+      "summary": "Truthful AI 和加州大学伯克利分校的研究人员通过对用户问题进行微小改动，操纵了 Llama-3.1 等语言模型，而无需触及训练数据中的任何一个答案。他们以这种方式训练完模型后，在……处一个简单的“嘿”",
+      "publishedAt": "2026-12-27T14:19:17.000Z",
+      "titleOriginal": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "summaryOriginal": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the ",
+      "titleZh": "“无毒中毒”让研究人员通过对训练提示进行微小调整，在人工智能模型中植入后门",
+      "summaryZh": "Truthful AI 和加州大学伯克利分校的研究人员通过对用户问题进行微小改动，操纵了 Llama-3.1 等语言模型，而无需触及训练数据中的任何一个答案。他们以这种方式训练完模型后，在……处一个简单的“嘿”",
       "language": "zh-CN"
     },
     {
