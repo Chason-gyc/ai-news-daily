@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T06:01:42.225Z",
+  "updatedAt": "2026-12-29T06:56:31.765Z",
   "count": 10,
   "frontierReleases": {
-    "updatedAt": "2026-12-28T06:01:35.811Z",
+    "updatedAt": "2026-12-29T06:56:25.063Z",
     "perOrgLimit": 3,
     "groups": [
       {
@@ -297,65 +297,57 @@
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A returned HTTP 503"
     },
     {
-      "source": "Google DeepMind YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A returned HTTP 503"
-    },
-    {
-      "source": "Anthropic YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA returned HTTP 503"
-    },
-    {
       "source": "NVIDIA Developer YouTube",
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw returned HTTP 503"
     }
   ],
   "items": [
     {
-      "title": "Google Deepmind推出新保障措施，以阻止Gemini协助破解加密",
-      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "title": "新基准显示，模糊的提示正在阻碍您的 AI 编码代理",
+      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI research",
+      "summary": "新的 Senior SWE-bench 基准测试为 18 个领先的 AI 模型提供了编程任务的简要说明，而非详细提示。即使是表现最佳的 Claude Fable 5，在同时考虑正确性和代码质量的情况下，得分也仅为 34.6%。",
+      "publishedAt": "2026-12-28T18:41:12.000Z",
+      "titleOriginal": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summaryOriginal": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
+      "titleZh": "新基准显示，模糊的提示正在阻碍您的 AI 编码代理",
+      "summaryZh": "新的 Senior SWE-bench 基准测试为 18 个领先的 AI 模型提供了编程任务的简要说明，而非详细提示。即使是表现最佳的 Claude Fable 5，在同时考虑正确性和代码质量的情况下，得分也仅为 34.6%。",
+      "language": "zh-CN"
+    },
+    {
+      "title": "Anthropic因在Claude应用程序中秘密收集数据而受到批评",
+      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
       "tag": "AI in practice",
-      "summary": "Google Deepmind正在为其最新的Gemini模型Carbon和Neon推出新的安全措施，并计划更新其使用政策。该公司表示，人工智能正在增加对广泛使用的加密方法的攻击风险。美国国家安全局（NSA）和网络安全与基础设施安全局（CISA）已",
-      "publishedAt": "2026-12-27T18:35:03.000Z",
-      "titleOriginal": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "summaryOriginal": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA hav",
-      "titleZh": "Google Deepmind推出新保障措施，以阻止Gemini协助破解加密",
-      "summaryZh": "Google Deepmind正在为其最新的Gemini模型Carbon和Neon推出新的安全措施，并计划更新其使用政策。该公司表示，人工智能正在增加对广泛使用的加密方法的攻击风险。美国国家安全局（NSA）和网络安全与基础设施安全局（CISA）已",
+      "summary": "Anthropic已停止在Claude Desktop中进行的一项设备验证测试，此前有用户报告称，名为“Umber Finch”的模块在测试期间运行了153次系统查询，并跟踪了键盘和鼠标活动。Anthropic的Addy Osmani表示，该模块",
+      "publishedAt": "2026-12-28T15:38:17.000Z",
+      "titleOriginal": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "summaryOriginal": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the mo",
+      "titleZh": "Anthropic因在Claude应用程序中秘密收集数据而受到批评",
+      "summaryZh": "Anthropic已停止在Claude Desktop中进行的一项设备验证测试，此前有用户报告称，名为“Umber Finch”的模块在测试期间运行了153次系统查询，并跟踪了键盘和鼠标活动。Anthropic的Addy Osmani表示，该模块",
       "language": "zh-CN"
     },
     {
-      "title": "人工智能模型认为 GPT-6.2 Astra 非常搞笑，但人类并不这么认为",
-      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "title": "即使用户对人工智能代理的控制有限，他们也可能对其行为承担责任。",
+      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
-      "tag": "AI research",
-      "summary": "在Mercor的一项研究中，GPT-6.2 Astra在《纽约客》的漫画配文比赛中74%的时间输给了人类决赛选手。人工智能模型在原创性和文字游戏方面往往更胜一筹，但在简洁性和清晰度方面则略显不足。当Claude、G",
-      "publishedAt": "2026-12-27T15:09:44.000Z",
-      "titleOriginal": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "summaryOriginal": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, G",
-      "titleZh": "人工智能模型认为 GPT-6.2 Astra 非常搞笑，但人类并不这么认为",
-      "summaryZh": "在Mercor的一项研究中，GPT-6.2 Astra在《纽约客》的漫画配文比赛中74%的时间输给了人类决赛选手。人工智能模型在原创性和文字游戏方面往往更胜一筹，但在简洁性和清晰度方面则略显不足。当Claude、G",
-      "language": "zh-CN"
-    },
-    {
-      "title": "“无毒中毒”让研究人员通过对训练提示进行微小调整，在人工智能模型中植入后门",
-      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "source": "The Decoder",
-      "sourceHome": "https://the-decoder.com/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "AI research",
-      "summary": "Truthful AI 和加州大学伯克利分校的研究人员通过对用户问题进行微小改动，操纵了 Llama-3.1 等语言模型，而无需触及训练数据中的任何一个答案。他们以这种方式训练完模型后，在……处一个简单的“嘿”",
-      "publishedAt": "2026-12-27T14:19:17.000Z",
-      "titleOriginal": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "summaryOriginal": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the ",
-      "titleZh": "“无毒中毒”让研究人员通过对训练提示进行微小调整，在人工智能模型中植入后门",
-      "summaryZh": "Truthful AI 和加州大学伯克利分校的研究人员通过对用户问题进行微小改动，操纵了 Llama-3.1 等语言模型，而无需触及训练数据中的任何一个答案。他们以这种方式训练完模型后，在……处一个简单的“嘿”",
+      "tag": "AI and society",
+      "summary": "哈佛大学、斯坦福大学和麻省理工学院的研究人员警告称，人工智能提供商可以充当“影子主导者”，在幕后操控软件，同时让用户为软件的错误承担责任。在审查的 88 个系统提示中，约有 40% 包含……",
+      "publishedAt": "2026-12-28T15:14:57.000Z",
+      "titleOriginal": "Users could be liable for what AI agents do, even when they have little control over them",
+      "summaryOriginal": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained inst",
+      "titleZh": "即使用户对人工智能代理的控制有限，他们也可能对其行为承担责任。",
+      "summaryZh": "哈佛大学、斯坦福大学和麻省理工学院的研究人员警告称，人工智能提供商可以充当“影子主导者”，在幕后操控软件，同时让用户为软件的错误承担责任。在审查的 88 个系统提示中，约有 40% 包含……",
       "language": "zh-CN"
     },
     {
