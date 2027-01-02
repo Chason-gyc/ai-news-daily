@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T06:36:04.487Z",
+  "updatedAt": "2027-01-02T05:53:46.967Z",
   "count": 10,
   "frontierReleases": {
-    "updatedAt": "2027-01-01T06:35:48.327Z",
+    "updatedAt": "2027-01-02T05:53:39.602Z",
     "perOrgLimit": 3,
     "groups": [
       {
@@ -293,20 +293,12 @@
       "message": "https://api.substack.com/feed/podcast/69345.rss returned HTTP 403"
     },
     {
-      "source": "OpenAI YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A returned HTTP 503"
-    },
-    {
       "source": "Google DeepMind YouTube",
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A returned HTTP 503"
     },
     {
       "source": "Anthropic YouTube",
       "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA returned HTTP 503"
-    },
-    {
-      "source": "NVIDIA Developer YouTube",
-      "message": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw returned HTTP 503"
     }
   ],
   "items": [
@@ -319,7 +311,7 @@
       "frontierOrgId": null,
       "tag": "cs.AI",
       "summary": "arXiv:2612.49216v1 公告类型：新摘要：小规模语言模型（SLM）已成为在边缘设备上实现隐私保护、低延迟人工智能的一个有前景的解决方案。然而，SLM 推理仍然受到内存的限制。",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
       "titleOriginal": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "summaryOriginal": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by mem",
       "titleZh": "SLMCoach：采用跨回合重用的情境自适应LM-Head缓存，以实现高效的小型语言模型推理",
@@ -335,7 +327,7 @@
       "frontierOrgId": null,
       "tag": "cs.AI",
       "summary": "arXiv:2612.49247v1 公告类型：新 摘要：在受监管的工作中运行人工智能代理的组织必须自动记录代理所做的事情（《欧盟人工智能法案》第12条），保护这些记录免遭篡改和删除（DORA），删除个人数据",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
       "titleOriginal": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
       "summaryOriginal": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal da",
       "titleZh": "代理原生合规数据库：根据《欧盟人工智能法案》、《数字运营韧性法案》(DORA) 和《通用数据保护条例》(GDPR) 对人工智能代理进行可验证的记录、删除和监督",
@@ -351,7 +343,7 @@
       "frontierOrgId": null,
       "tag": "cs.AI",
       "summary": "arXiv:2612.49257v1 公告类型：新摘要：当语言模型无法重现某个事实时，它应该搜索其历史记录，还是报告用户从未提供过该事实？我们将先前接触形式化为地址在上下文中的成员资格，并",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
       "titleOriginal": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
       "summaryOriginal": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and ",
       "titleZh": "Akili：在有界语言模型记忆下的先前接触识别",
@@ -359,51 +351,67 @@
       "language": "zh-CN"
     },
     {
-      "title": "前沿雷达#6：在技术可复制性时代进行思考",
-      "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-      "source": "The Decoder",
-      "sourceHome": "https://the-decoder.com/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "Artificial Intelligence",
-      "summary": "Anthropic的数学家Levent Alpöge与Claude一起证明了黎曼猜想，但他将这一成就描述为“失去了一盏主要的指路明灯”。继艺术和代码之后，数学证明现在也只需一个提示即可实现。前沿雷达#",
-      "publishedAt": "2026-12-31T13:59:56.000Z",
-      "titleOriginal": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-      "summaryOriginal": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #",
-      "titleZh": "前沿雷达#6：在技术可复制性时代进行思考",
-      "summaryZh": "Anthropic的数学家Levent Alpöge与Claude一起证明了黎曼猜想，但他将这一成就描述为“失去了一盏主要的指路明灯”。继艺术和代码之后，数学证明现在也只需一个提示即可实现。前沿雷达#",
-      "language": "zh-CN"
-    },
-    {
-      "title": "批评人士称，Claude 将一个生物学问题搞得比实际情况更加复杂。",
-      "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-      "source": "The Decoder",
-      "sourceHome": "https://the-decoder.com/",
-      "category": "产业媒体",
-      "frontierOrgId": null,
-      "tag": "AI research",
-      "summary": "专家们正在质疑另一个“Claude猜想”，这是由一个1亿美元研究资助项目生成的人工智能假设。他们表示，Claude 忽视了生物和空间限制，并借鉴了一系列有问题的类比来构建",
-      "publishedAt": "2026-12-31T13:31:12.000Z",
-      "titleOriginal": "Claude made a biology problem more complicated than it needed to be, critics say",
-      "summaryOriginal": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build",
-      "titleZh": "批评人士称，Claude 将一个生物学问题搞得比实际情况更加复杂。",
-      "summaryZh": "专家们正在质疑另一个“Claude猜想”，这是由一个1亿美元研究资助项目生成的人工智能假设。他们表示，Claude 忽视了生物和空间限制，并借鉴了一系列有问题的类比来构建",
-      "language": "zh-CN"
-    },
-    {
-      "title": "更改一个词，即可使AI检测器Pangram的判定结果从100% AI变为完全由人类撰写",
-      "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "title": "由于人工智能使网络攻击的成本更低、自动化更轻松，黑客在假日季忙得不可开交。",
+      "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
       "source": "The Decoder",
       "sourceHome": "https://the-decoder.com/",
       "category": "产业媒体",
       "frontierOrgId": null,
       "tag": "AI in practice",
-      "summary": "在一篇文章中将“Claude”替换为“Chrome”，AI检测器Pangram的判断结果就从100% AI变成了100%人类。首席执行官Max Spero表示，改进工作正在进行中，但即使对于Pangram自己的团队来说，它仍然是一个黑匣子。文章",
-      "publishedAt": "2026-12-31T12:33:29.000Z",
-      "titleOriginal": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-      "summaryOriginal": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article",
-      "titleZh": "更改一个词，即可使AI检测器Pangram的判定结果从100% AI变为完全由人类撰写",
-      "summaryZh": "在一篇文章中将“Claude”替换为“Chrome”，AI检测器Pangram的判断结果就从100% AI变成了100%人类。首席执行官Max Spero表示，改进工作正在进行中，但即使对于Pangram自己的团队来说，它仍然是一个黑匣子。文章",
+      "summary": "在假期期间，数十起网络攻击袭击了企业和政府机构，迫使法国当局关闭公共服务，并促使美国多个州宣布进入紧急状态。微软的研究表明，一次攻击是如何",
+      "publishedAt": "2027-01-01T17:12:50.000Z",
+      "titleOriginal": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "summaryOriginal": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single atta",
+      "titleZh": "由于人工智能使网络攻击的成本更低、自动化更轻松，黑客在假日季忙得不可开交。",
+      "summaryZh": "在假期期间，数十起网络攻击袭击了企业和政府机构，迫使法国当局关闭公共服务，并促使美国多个州宣布进入紧急状态。微软的研究表明，一次攻击是如何",
+      "language": "zh-CN"
+    },
+    {
+      "title": "将这种活力带入2027年 🔥",
+      "link": "https://www.youtube.com/shorts/90saA1BdDVo",
+      "source": "NVIDIA Developer YouTube",
+      "sourceHome": "https://www.youtube.com/@NVIDIADeveloper",
+      "category": "视频/访谈",
+      "frontierOrgId": null,
+      "tag": "",
+      "summary": "",
+      "publishedAt": "2027-01-01T17:06:04.000Z",
+      "titleOriginal": "Bringing This Energy Into 2027 🔥",
+      "summaryOriginal": "",
+      "titleZh": "将这种活力带入2027年 🔥",
+      "summaryZh": "",
+      "language": "zh-CN"
+    },
+    {
+      "title": "SpaceXSI推出Grok 5测试版，缩小与OpenAI和Anthropic的差距",
+      "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI in practice",
+      "summary": "Grok 5即将推出，成为SpaceX平台上用于编程、工程和知识工作的新一代旗舰人工智能模型。独立测试表明，该模型较其前身有显著提升，但OpenAI和Anthropic仍领先一步。文章《SpaceXSI 发布》",
+      "publishedAt": "2027-01-01T16:01:51.000Z",
+      "titleOriginal": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "summaryOriginal": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launche",
+      "titleZh": "SpaceXSI推出Grok 5测试版，缩小与OpenAI和Anthropic的差距",
+      "summaryZh": "Grok 5即将推出，成为SpaceX平台上用于编程、工程和知识工作的新一代旗舰人工智能模型。独立测试表明，该模型较其前身有显著提升，但OpenAI和Anthropic仍领先一步。文章《SpaceXSI 发布》",
+      "language": "zh-CN"
+    },
+    {
+      "title": "四个人、几个星期、不到800万美元的硬件投入：River-1标志着River AI首次迈向更高效的AI训练",
+      "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "source": "The Decoder",
+      "sourceHome": "https://the-decoder.com/",
+      "category": "产业媒体",
+      "frontierOrgId": null,
+      "tag": "AI in practice",
+      "summary": "这家美国初创公司表示，其2.66万亿参数的模型优于它测试过的所有开源模型。xAI的联合创始人兼首席执行官Igor Babuschkin认为，更快、更便宜的训练是与那些将模型封闭的人工智能实验室竞争的关键。文章Fo",
+      "publishedAt": "2027-01-01T14:58:32.000Z",
+      "titleOriginal": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "summaryOriginal": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Fo",
+      "titleZh": "四个人、几个星期、不到800万美元的硬件投入：River-1标志着River AI首次迈向更高效的AI训练",
+      "summaryZh": "这家美国初创公司表示，其2.66万亿参数的模型优于它测试过的所有开源模型。xAI的联合创始人兼首席执行官Igor Babuschkin认为，更快、更便宜的训练是与那些将模型封闭的人工智能实验室竞争的关键。文章Fo",
       "language": "zh-CN"
     },
     {
@@ -419,22 +427,6 @@
       "titleOriginal": "Preview iOS apps in Codex Cloud",
       "summaryOriginal": "",
       "titleZh": "在 Codex Cloud 中预览 iOS 应用",
-      "summaryZh": "",
-      "language": "zh-CN"
-    },
-    {
-      "title": "网络防御的开源工具。🦾",
-      "link": "https://www.youtube.com/shorts/UN-adq4Lj9E",
-      "source": "NVIDIA Developer YouTube",
-      "sourceHome": "https://www.youtube.com/@NVIDIADeveloper",
-      "category": "视频/访谈",
-      "frontierOrgId": null,
-      "tag": "",
-      "summary": "",
-      "publishedAt": "2026-12-23T20:00:29.000Z",
-      "titleOriginal": "Open Source for Cyber Defense. 🦾",
-      "summaryOriginal": "",
-      "titleZh": "网络防御的开源工具。🦾",
       "summaryZh": "",
       "language": "zh-CN"
     },
